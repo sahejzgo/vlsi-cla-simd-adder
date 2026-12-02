@@ -1,0 +1,3 @@
+RESULT base: PASS (153 vectors x 10 outputs, 0 failing)
+RESULT s0: PASS (153 vectors x 10 outputs, 0 failing)
+RESULT s1: PASS (153 vectors x 10 outputs, 0 failing)

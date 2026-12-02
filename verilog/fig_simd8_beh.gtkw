@@ -1,0 +1,26 @@
+[dumpfile] "tb_simd8.vcd"
+[timestart] 0
+[size] 1300 650
+[pos] 40 40
+*-13.000000 2000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 220
+-Sahej_Goel-2025112004-PartIII-simd8-struct-vs-beh
+@22
+tb_simd8.a[7:0]
+tb_simd8.b[7:0]
+@28
+tb_simd8.cin0
+tb_simd8.mode
+-structural simd8
+@22
+tb_simd8.s[7:0]
+@28
+tb_simd8.co0
+tb_simd8.co1
+-behavioural simd8_beh
+@22
+tb_simd8.sh[7:0]
+@28
+tb_simd8.hco0
+tb_simd8.hco1

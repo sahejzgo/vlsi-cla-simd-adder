@@ -1,0 +1,65 @@
+magic
+tech scmos
+timestamp 1796107893
+<< metal1 >>
+rect 0 152 496 158
+rect 0 0 496 6
+<< metal2 >>
+rect 2 84 7 89
+rect 126 84 131 89
+rect 250 84 255 89
+rect 374 84 379 89
+rect 2 57 7 62
+rect 126 57 131 62
+rect 250 57 255 62
+rect 374 57 379 62
+rect 2 48 7 53
+rect 126 48 131 53
+rect 250 48 255 53
+rect 374 48 379 53
+use L_xor2  X0 ../cells
+timestamp 1794580202
+transform 1 0 0 0 1 0
+box -3 0 127 161
+use L_xor2  X1
+timestamp 1794580202
+transform 1 0 124 0 1 0
+box -3 0 127 161
+use L_xor2  X2
+timestamp 1794580202
+transform 1 0 248 0 1 0
+box -3 0 127 161
+use L_xor2  X3
+timestamp 1794580202
+transform 1 0 372 0 1 0
+box -3 0 127 161
+<< labels >>
+rlabel metal2 2 57 7 62 0 p0
+port 1 nsew
+rlabel metal2 126 57 131 62 0 p1
+port 2 nsew
+rlabel metal2 250 57 255 62 0 p2
+port 3 nsew
+rlabel metal2 374 57 379 62 0 p3
+port 4 nsew
+rlabel metal2 2 48 7 53 0 c0
+port 5 nsew
+rlabel metal2 126 48 131 53 0 c1
+port 6 nsew
+rlabel metal2 250 48 255 53 0 c2
+port 7 nsew
+rlabel metal2 374 48 379 53 0 c3
+port 8 nsew
+rlabel metal2 2 84 7 89 0 s0
+port 9 nsew
+rlabel metal2 126 84 131 89 0 s1
+port 10 nsew
+rlabel metal2 250 84 255 89 0 s2
+port 11 nsew
+rlabel metal2 374 84 379 89 0 s3
+port 12 nsew
+rlabel metal1 0 152 496 158 0 vdd
+port 13 nsew
+rlabel metal1 0 0 496 6 0 gnd
+port 14 nsew
+<< end >>

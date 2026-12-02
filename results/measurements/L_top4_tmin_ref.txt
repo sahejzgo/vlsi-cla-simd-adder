@@ -1,0 +1,3 @@
+  T = 990 ps: pass
+  T = 985 ps: pass
+TMIN <= 985 ps (scan didn't reach a failure)

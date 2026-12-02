@@ -1,0 +1,4 @@
+  T = 1000 ps: pass
+  T = 990 ps: pass
+  T = 980 ps: FAIL [(18, 's3', 0, 1.8)]
+TMIN 990 ps -> fmax(measured) = 1.010 GHz  (defaults)

@@ -1,0 +1,23 @@
+  base T = 1400 ps: pass
+  base T = 1390 ps: pass
+  base T = 1380 ps: pass
+  base T = 1370 ps: pass
+  base T = 1360 ps: pass
+  base T = 1350 ps: pass
+  base T = 1340 ps: pass
+  base T = 1330 ps: pass
+  base T = 1320 ps: pass
+  base T = 1310 ps: pass
+  base T = 1300 ps: pass
+  base T = 1290 ps: pass
+  base T = 1280 ps: pass
+  base T = 1270 ps: pass
+  base T = 1260 ps: pass
+  base T = 1250 ps: pass
+  base T = 1240 ps: pass
+  base T = 1230 ps: pass
+  base T = 1220 ps: pass
+  base T = 1210 ps: pass
+  base T = 1200 ps: pass
+  base T = 1190 ps: FAIL [(18, 's7')]
+TMIN base 1200 ps

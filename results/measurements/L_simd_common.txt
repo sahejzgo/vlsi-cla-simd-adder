@@ -1,0 +1,15 @@
+coarse: base 1430 s0 1620
+  base T = 1430 ps: pass
+  base T = 1425 ps: FAIL [(9, 's7')]
+TMIN base 1430 ps
+  s0 T = 1620 ps: pass
+  s0 T = 1615 ps: pass
+TMIN s0 not bracketed (lo=1615, last pass=1615)
+common T = 1615
+REGCHECK base at 1615 ps: PASS (47 vectors)
+REGCHECK s0 at 1615 ps: PASS (47 vectors)
+REGCHECK s1 at 1615 ps: PASS (47 vectors)
+T = 1615 ps (0.619 GHz), 10 cycles, 11 random vectors (seed 7), same inputs for all DUTs
+POWER base Pavg = 2281.0 uW
+POWER s0 Pavg = 2311.1 uW
+POWER s1 Pavg = 2008.7 uW

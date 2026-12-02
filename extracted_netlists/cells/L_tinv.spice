@@ -1,0 +1,21 @@
+* NGSPICE file created from L_tinv.ext - technology: scmos
+
+.subckt L_tinv a y vdd gnd
+M1000 vdd a y vdd CMOSP w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=1.701p ps=3.96u
+M1001 y a gnd Gnd CMOSN w=1.35u l=0.18u
++  ad=0.8505p pd=2.61u as=1.0935p ps=4.32u
+M1002 y a vdd vdd CMOSP w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1003 gnd a y Gnd CMOSN w=1.35u l=0.18u
++  ad=1.0935p pd=4.32u as=0.8505p ps=2.61u
+C0 a gnd 0.003467f
+C1 vdd a 0.309167f
+C2 y gnd 0.055267f
+C3 vdd y 0.161391f
+C4 a y 0.288842f
+C5 gnd 0 0.25373f
+C6 y 0 0.751139f
+C7 a 0 1.43789f
+C8 vdd 0 5.80421f
+.ends

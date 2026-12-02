@@ -1,0 +1,81 @@
+
+=== base
+  spec_a_up    slowest s7    tpHL  701.0 ps  s7 tpHL  701.0 ps
+  spec_a_dn    slowest s7    tpLH  793.1 ps  s7 tpLH  793.1 ps
+  c0_7F_up     slowest s7    tpLH  794.8 ps  s7 tpLH  794.8 ps
+  c0_7F_dn     slowest s7    tpHL  882.8 ps  s7 tpHL  882.8 ps
+  b0_FF_up     slowest s7    tpHL  873.0 ps  s7 tpHL  873.0 ps
+  b0_FF_dn     slowest s7    tpLH  966.8 ps  s7 tpLH  966.8 ps
+  a1_FF_up     slowest s7    tpHL  820.8 ps  s7 tpHL  820.8 ps
+  a1_FF_dn     slowest s7    tpLH  867.8 ps  s7 tpLH  867.8 ps
+  a1_7F_up     slowest s7    tpLH  914.6 ps  s7 tpLH  914.6 ps
+  a1_7F_dn     slowest s7    tpHL  957.5 ps  s7 tpHL  957.5 ps
+  b1_7F_up     slowest s7    tpLH  941.2 ps  s7 tpLH  941.2 ps
+  b1_7F_dn     slowest s7    tpHL  974.1 ps  s7 tpHL  974.1 ps
+  b2_7F_up     slowest s3    tpLH  575.5 ps
+  b2_7F_dn     slowest s3    tpHL  572.2 ps
+  lo_b2_up     slowest s3    tpLH  575.5 ps
+  lo_b2_dn     slowest s3    tpHL  572.2 ps
+  hi_b2_up     slowest s6    tpLH  365.9 ps
+  hi_b2_dn     slowest s6    tpHL  350.5 ps
+  hi_g4_up     slowest s7    tpLH  564.4 ps  s7 tpLH  564.4 ps
+  hi_g4_dn     slowest s7    tpHL  568.6 ps  s7 tpHL  568.6 ps
+  (a) spec vector cin0 -> S7 (tpHL): 701.0 ps
+  worst of the vector set: 974.1 ps (b1_7F_dn, s7)
+
+=== s0
+  spec_a_up    slowest s7    tpHL  789.8 ps  s7 tpHL  789.8 ps
+  spec_a_dn    slowest s7    tpLH  925.4 ps  s7 tpLH  925.4 ps
+  c0_7F_up     slowest s7    tpLH  883.6 ps  s7 tpLH  883.6 ps
+  c0_7F_dn     slowest s7    tpHL 1014.5 ps  s7 tpHL 1014.5 ps
+  b0_FF_up     slowest s7    tpHL  971.1 ps  s7 tpHL  971.1 ps
+  b0_FF_dn     slowest s7    tpLH 1103.6 ps  s7 tpLH 1103.6 ps
+  a1_FF_up     slowest s7    tpHL  909.5 ps  s7 tpHL  909.5 ps
+  a1_FF_dn     slowest s7    tpLH 1005.6 ps  s7 tpLH 1005.6 ps
+  a1_7F_up     slowest s7    tpLH 1003.3 ps  s7 tpLH 1003.3 ps
+  a1_7F_dn     slowest s7    tpHL 1094.7 ps  s7 tpHL 1094.7 ps
+  b1_7F_up     slowest s7    tpLH 1029.9 ps  s7 tpLH 1029.9 ps
+  b1_7F_dn     slowest s7    tpHL 1111.2 ps  s7 tpHL 1111.2 ps
+  b2_7F_up     slowest s3    tpLH  575.5 ps
+  b2_7F_dn     slowest s3    tpHL  572.2 ps
+  lo_b2_up     slowest s3    tpLH  575.5 ps
+  lo_b2_dn     slowest s3    tpHL  572.2 ps
+  hi_b2_up     slowest s6    tpLH  365.9 ps
+  hi_b2_dn     slowest s6    tpHL  350.5 ps
+  hi_g4_up     slowest s7    tpLH  564.4 ps  s7 tpLH  564.4 ps
+  hi_g4_dn     slowest s7    tpHL  568.6 ps  s7 tpHL  568.6 ps
+  (a) spec vector cin0 -> S7 (tpHL): 789.8 ps
+  worst of the vector set: 1111.2 ps (b1_7F_dn, s7)
+
+=== s1
+  spec_a_up    slowest s3    tpHL  299.2 ps
+  spec_a_dn    slowest s3    tpLH  315.3 ps
+  c0_7F_up     slowest s3    tpHL  299.2 ps
+  c0_7F_dn     slowest s3    tpLH  315.3 ps
+  b0_FF_up     slowest s3    tpHL  476.5 ps
+  b0_FF_dn     slowest s3    tpLH  497.3 ps
+  a1_FF_up     slowest s3    tpHL  440.6 ps
+  a1_FF_dn     slowest s3    tpLH  439.5 ps
+  a1_7F_up     slowest s3    tpHL  440.6 ps
+  a1_7F_dn     slowest s3    tpLH  439.5 ps
+  b1_7F_up     slowest s3    tpHL  467.2 ps
+  b1_7F_dn     slowest s3    tpLH  456.0 ps
+  b2_7F_up     slowest s3    tpLH  575.5 ps
+  b2_7F_dn     slowest s3    tpHL  572.2 ps
+  lo_b2_up     slowest s3    tpLH  575.5 ps
+  lo_b2_dn     slowest s3    tpHL  572.2 ps
+  hi_b2_up     slowest s6    tpLH  365.9 ps
+  hi_b2_dn     slowest s6    tpHL  350.5 ps
+  hi_g4_up     slowest s7    tpLH  564.4 ps  s7 tpLH  564.4 ps
+  hi_g4_dn     slowest s7    tpHL  568.6 ps  s7 tpHL  568.6 ps
+  (a) S7 doesn't switch
+  worst of the vector set: 575.5 ps (b2_7F_up, s3)
+
+FINAL VALUES: ALL CORRECT
+SUMMARY base spec_a_s7_ps=701.0 worst_ps=974.1 worst_run=b1_7F_dn worst_out=s7
+SUMMARY s0 spec_a_s7_ps=789.8 worst_ps=1111.2 worst_run=b1_7F_dn worst_out=s7
+SUMMARY s1 spec_a_s7_ps=nan worst_ps=575.5 worst_run=b2_7F_up worst_out=s3
+
+real	1m5.526s
+user	3m14.001s
+sys	0m0.903s

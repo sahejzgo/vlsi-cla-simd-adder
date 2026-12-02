@@ -1,0 +1,941 @@
+timestamp 1796107893
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use L_nand2 X1a 1 0 0 0 1 0
+use L_nand2 X1o 1 0 44 0 1 0
+use L_nand3 X2a 1 0 88 0 1 0
+use L_nand2 X2b 1 0 148 0 1 0
+use L_nand3 X2o 1 0 192 0 1 0
+use L_nand4 X3a 1 0 252 0 1 0
+use L_nand3 X3b 1 0 392 0 1 0
+use L_nand2 X3c 1 0 452 0 1 0
+use L_nand4 X3o 1 0 496 0 1 0
+use L_nand5 X4a 1 0 636 0 1 0
+use L_nand5 X4o 1 0 1052 0 1 0
+use L_nand2 X4d 1 0 1008 0 1 0
+use L_nand3 X4c 1 0 948 0 1 0
+use L_nand4 X4b 1 0 808 0 1 0
+port "t0" 1 2 4 643 9 m4
+port "g2" 7 1010 57 1015 62 m2
+port "gbar0" 8 46 57 51 62 m2
+port "g1" 6 463 76 973 81 m4
+port "t1" 2 99 22 833 27 m4
+port "t2" 3 272 31 964 36 m4
+port "gbar1" 9 194 66 199 71 m2
+port "g0" 5 159 40 842 45 m4
+port "t3" 4 665 4 1015 9 m4
+port "gbar2" 10 498 75 503 80 m2
+port "gbar3" 11 1054 84 1059 89 m2
+port "c0" 12 11 13 679 18 m4
+port "c4" 16 1054 93 1059 98 m2
+port "c3" 15 498 93 503 98 m2
+port "c2" 14 194 93 199 98 m2
+port "c1" 13 46 93 51 98 m2
+port "gnd" 18 0 0 1224 6 m1
+port "vdd" 17 0 152 1224 158 m1
+node "t0" 14 949.694 2 4 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 100 80 980 432 3205 1292 0 0 0 0
+node "g2" 0 82.3521 1010 57 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "gbar0" 0 82.3521 46 57 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "g1" 8 749.861 463 76 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 195 98 2550 1030 0 0 0 0
+node "t1" 17 1064.68 99 22 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 150 120 1200 540 3670 1478 0 0 0 0
+node "t2" 15 1023.18 272 31 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 150 120 930 432 3460 1394 0 0 0 0
+node "gbar1" 0 108.247 194 66 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "g0" 12 845.893 159 40 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 75 60 465 216 3415 1376 0 0 0 0
+node "t3" 10 793.985 665 4 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 100 80 1115 486 1750 710 0 0 0 0
+node "gbar2" 0 108.247 498 75 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "gbar3" 0 82.3521 1054 84 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "c0" 15 833.355 11 13 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 100 80 1250 540 3340 1346 0 0 0 0
+node "c4" 0 82.3521 1054 93 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "n4d" 4 407.5 1019 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 850 360 335 144 0 0 0 0
+node "n4c" 4 366.25 977 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 535 234 500 210 0 0 0 0
+node "n4b" 6 388.548 850 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 580 252 1090 446 0 0 0 0
+node "n4a" 8 436.521 683 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 625 270 1880 762 0 0 0 0
+node "c3" 0 108.247 498 93 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "n3c" 2 298.521 472 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 355 162 245 108 0 0 0 0
+node "n3b" 3 299.941 421 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 230 112 455 192 0 0 0 0
+node "n3a" 4 440.305 294 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 275 130 1045 428 0 0 0 0
+node "c2" 0 108.247 194 93 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "n2b" 2 302.232 168 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 230 112 200 90 0 0 0 0
+node "n2a" 3 334.608 117 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 445 198 410 174 0 0 0 0
+node "c1" 0 108.247 46 93 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "n1a" 3 332.286 20 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 535 234 155 72 0 0 0 0
+node "gnd" 16 4784.89 0 0 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7344 2460 0 0 0 0 0 0 0 0 0 0
+node "vdd" 16 4784.89 0 152 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7344 2460 0 0 0 0 0 0 0 0 0 0
+cap "c0" "t2" 114.712
+cap "n3b" "g0" 9.54
+cap "gnd" "t0" 97.7104
+cap "n1a" "c0" 152.595
+cap "t2" "t0" 9.8513
+cap "t3" "g0" 20.093
+cap "c0" "t1" 1195.44
+cap "n3c" "g0" 90.405
+cap "n3a" "t2" 0.585409
+cap "t1" "t0" 241.898
+cap "c0" "g1" 10.3197
+cap "n4d" "g2" 0.676231
+cap "n3a" "t1" 7.09922
+cap "n4a" "t3" 642.875
+cap "n2a" "c0" 95.4
+cap "gnd" "t3" 54.3997
+cap "t3" "t2" 229.894
+cap "n4b" "t3" 20.093
+cap "n4a" "g0" 10.2417
+cap "n3a" "g1" 8.62051
+cap "t3" "t1" 20.093
+cap "g0" "t2" 1102.08
+cap "gbar2" "g1" 2.61413
+cap "n4c" "t3" 10.2417
+cap "n3b" "g1" 100.256
+cap "c4" "gbar3" 13.05
+cap "gnd" "n4a" 0.198456
+cap "t3" "g1" 7.09922
+cap "g0" "t1" 197.206
+cap "c0" "t0" 1292.56
+cap "n4d" "t3" 126.09
+cap "n4a" "t2" 9.8513
+cap "n3c" "g1" 67.7744
+cap "n4a" "n4b" 469.391
+cap "g0" "g1" 7.09922
+cap "n4b" "t2" 220.962
+cap "n4a" "t1" 286.601
+cap "n4a" "n4c" 10.2417
+cap "n2a" "g0" 84.432
+cap "t2" "t1" 1338.48
+cap "t3" "g2" 13.05
+cap "n4a" "g1" 10.632
+cap "c0" "t3" 195.476
+cap "n4b" "n4c" 251.681
+cap "n4a" "n4d" 83.6513
+cap "n3a" "n3b" 165.6
+cap "gnd" "n4d" 11.1257
+cap "t2" "g1" 0.292704
+cap "n4b" "g1" 11.0224
+cap "c0" "g0" 20.093
+cap "n4b" "n4d" 9.8513
+cap "n2b" "gbar1" 2.94504
+cap "n3b" "gbar2" 0.140317
+cap "n3a" "n3c" 75.7449
+cap "t1" "g1" 0.292704
+cap "g0" "t0" 20.8737
+cap "n4c" "g1" 35.775
+cap "n4c" "n4d" 105.642
+cap "n4a" "c0" 190.485
+cap "n3a" "g0" 10.8078
+cap "n2a" "t1" 161.922
+cap "n1a" "gbar0" 13.05
+cap "n3b" "n3c" 43.7293
+cap "gnd" "c0" 0.375242
+cap "X1a/a" "X1a/a_15_9#" 0.0229073
+cap "X1a/b" "X1a/y" 15.235
+cap "X1o/b" "X2a/b" 13.05
+cap "X1a/b" "X1o/b" 13.605
+cap "X1o/y" "X2a/y" 42.5057
+cap "X2a/vdd" "X1o/y" 0.0867251
+cap "X1a/a" "X1a/gnd" 1.88325
+cap "X1a/b" "X1a/a_15_9#" 7.53261
+cap "X1a/a" "X1o/y" 0.207091
+cap "X1a/y" "X1o/b" -13.05
+cap "X1a/a" "X1o/a_15_9#" 0.0229073
+cap "X1a/y" "X1a/a_15_9#" 5.46976
+cap "X2a/vdd" "X2a/y" 0.129815
+cap "X1a/b" "X1a/gnd" 7.43595
+cap "X1a/b" "X1o/y" 3.91512
+cap "X1a/a" "X2a/y" 12.8817
+cap "X1a/y" "X1a/gnd" 3.72562
+cap "X2a/vdd" "X1a/a" -0.501151
+cap "X1a/b" "X1o/a_15_9#" 6.29872
+cap "X2a/vdd" "X2a/c" 0.153363
+cap "X1a/y" "X1o/y" 50.9381
+cap "X1a/b" "X2a/y" 0.81961
+cap "X2a/vdd" "X2a/b" -0.0511319
+cap "X2a/y" "X2a/b" 0.191767
+cap "X2a/vdd" "X1a/b" 0.439385
+cap "X1a/a" "X2a/b" -7.10543e-15
+cap "X1a/y" "X2a/y" 0.191975
+cap "X1a/a" "X1a/b" 16.3294
+cap "X2a/vdd" "X1a/y" 11.3823
+cap "X1o/b" "X2a/y" 0.191975
+cap "X1a/a" "X1a/y" 49.2226
+cap "X2a/vdd" "X1o/b" -0.102264
+cap "X1a/a" "X1o/b" 0.339873
+cap "X2a/y" "X2b/y" 13.4541
+cap "X2a/a" "X2a/y" 9.73188
+cap "X2a/a" "X2a/a_15_9#" 0.0229073
+cap "X2a/y" "X2b/a_15_9#" 0.0114535
+cap "X2a/b" "X2a/y" 34.9783
+cap "X2a/a" "X2a/a_31_9#" 0.0229073
+cap "X2a/b" "X2a/a_15_9#" 5.39909
+cap "X2a/y" "X2o/y" 1.78136
+cap "X2a/c" "X2a/y" 12.0806
+cap "X2a/b" "X2a/a_31_9#" 6.27581
+cap "X2a/c" "X2a/a_15_9#" 17.7376
+cap "X2o/vdd" "X2b/y" 13.2185
+cap "X2a/a" "X2a/gnd" 1.81104
+cap "X2b/b" "X2a/y" 0.570167
+cap "X2o/vdd" "X2a/a" -0.0306792
+cap "X2a/c" "X2a/a_31_9#" 6.28384
+cap "X2a/a" "X2b/y" 0.207091
+cap "X2a/b" "X2a/gnd" 7.53115
+cap "X2o/vdd" "X2a/b" 0.296167
+cap "X2a/a" "X2b/a_15_9#" 0.0229073
+cap "X2o/vdd" "X2o/y" 0.129815
+cap "X2a/c" "X2a/gnd" 7.42083
+cap "X2a/b" "X2b/y" 11.2547
+cap "X2a/a" "X2a/b" 28.4433
+cap "X2o/vdd" "X2a/c" 2.29172
+cap "X2b/y" "X2o/y" 42.5977
+cap "X2a/a" "X2o/y" 0.00173379
+cap "X2a/b" "X2b/a_15_9#" 6.26436
+cap "X2o/vdd" "X2o/c" 0.153363
+cap "X2a/c" "X2b/y" 4.09718
+cap "X2a/a" "X2a/c" 10.3294
+cap "X2o/vdd" "X2b/b" 0.394241
+cap "X2a/c" "X2b/a_15_9#" 6.27581
+cap "X2a/y" "X2a/a_15_9#" 0.00370569
+cap "X2b/y" "X2o/c" -2.22045e-16
+cap "X2a/b" "X2o/y" 0.559943
+cap "X2b/b" "X2b/y" 14.5664
+cap "X2a/a" "X2b/b" 0.339873
+cap "X2a/b" "X2a/c" 10.9126
+cap "X2a/c" "X2o/y" 0.367968
+cap "X2a/y" "X2a/a_31_9#" 7.45391
+cap "X2a/b" "X2b/b" 27.2857
+cap "X2a/y" "X2a/gnd" 3.71701
+cap "X2b/b" "X2o/y" 0.204978
+cap "X2a/c" "X2b/b" 0.553361
+cap "X2o/vdd" "X2a/y" 5.42148
+cap "X3a/d" "X3a/c" 9.38722
+cap "X3a/d" "X3a/vdd" 2.08977
+cap "X2o/c" "X3a/y" 0.191975
+cap "g0" "X3a/b" 0.223782
+cap "X2o/a" "X3a/b" 0.555042
+cap "X3a/b" "X2o/y" 3.35518
+cap "X3a/a" "X2b/gnd" 1.14143
+cap "X3a/d" "X2o/a" 0.553361
+cap "X3a/d" "X2o/y" 3.34527
+cap "X3a/a" "X3a/y" 12.9725
+cap "X3a/b" "X2o/a_15_9#" 6.29872
+cap "X2o/b" "X3a/b" 13.605
+cap "X3a/a" "X3a/a_15_9#" 0.0229073
+cap "X3a/d" "X2o/b" 0.553361
+cap "X3a/d" "X2o/a_15_9#" 6.27581
+cap "X3a/b" "X2o/a_31_9#" 6.29872
+cap "X2o/c" "X3a/b" 0.555042
+cap "X3a/vdd" "X3a/c" 2.39395
+cap "X3a/d" "X2o/a_31_9#" 6.27581
+cap "g0" "X3a/c" 0.22
+cap "X3a/a" "X3a/a_31_9#" 0.0229073
+cap "g0" "X3a/vdd" 0.00264734
+cap "X3a/d" "X2o/c" 0.553361
+cap "X3a/b" "X2b/gnd" 3.72835
+cap "X3a/vdd" "X2o/y" -0.0511319
+cap "X3a/a" "X3a/b" 15.0578
+cap "X3a/vdd" "X2o/a" -0.0306792
+cap "X3a/d" "X2b/gnd" 3.70977
+cap "g0" "X2o/y" 0.39572
+cap "g0" "X2o/a" 3.37725
+cap "X3a/b" "X3a/y" 7.67932
+cap "X3a/d" "X3a/a" 10.2787
+cap "X3a/d" "X3a/y" 8.51207
+cap "X2o/a" "X2o/y" 3.45508
+cap "g0" "X2o/a_15_9#" 0.0400854
+cap "X3a/vdd" "X2o/b" 0.930365
+cap "X3a/b" "X3a/a_15_9#" 6.55685
+cap "g0" "X2o/b" 1.11008
+cap "X2o/c" "X3a/c" 13.05
+cap "X2o/b" "X2o/y" 0.42737
+cap "X3a/d" "X3a/a_15_9#" 6.30299
+cap "X2o/a" "X2o/b" 0.70469
+cap "X3a/vdd" "X2o/c" -0.0511319
+cap "g0" "X2o/a_31_9#" 0.0400854
+cap "X3a/b" "X3a/a_31_9#" 4.922
+cap "g0" "X2o/c" 1.11008
+cap "X3a/a" "X3a/c" 9.43952
+cap "X3a/d" "X3a/a_31_9#" 9.99817
+cap "X3a/vdd" "X3a/a" -0.235236
+cap "g0" "X2b/gnd" 0.0264523
+cap "X3a/c" "X3a/y" 6.05548
+cap "g0" "X3a/a" 1.0553
+cap "X3a/d" "X3a/b" 17.6066
+cap "X3a/vdd" "X3a/y" 3.86136
+cap "X3a/a" "X2o/y" 0.0133826
+cap "g0" "X3a/y" 0.388772
+cap "X2o/a" "X3a/a" 13.3918
+cap "X2o/b" "X2o/c" 9.76007
+cap "X3a/c" "X3a/a_15_9#" 0.00327243
+cap "X2o/y" "X3a/y" 13.05
+cap "X2o/a" "X3a/y" 0.191975
+cap "X3a/a" "X2o/a_15_9#" 0.0229073
+cap "X2o/b" "X3a/a" 0.341764
+cap "X3a/c" "X3a/a_31_9#" 0.0089992
+cap "X2o/b" "X3a/y" 0.191975
+cap "X3a/a" "X2o/a_31_9#" 0.0229073
+cap "X2o/c" "X3a/a" 0.339873
+cap "X3a/b" "X3a/c" 9.26326
+cap "X3a/vdd" "X3a/b" 0.562082
+cap "t0" "X3a/a_79_9#" 0.0229073
+cap "c0" "X3a/y" 3.71323
+cap "X3b/a" "X3a/a_79_9#" 0.0114535
+cap "X3a/a" "X3b/b" 0.553361
+cap "X3b/vdd" "X3b/y" 0.129815
+cap "X3a/b" "g0" 1.1084
+cap "t0" "X3a/a_95_9#" 0.0229073
+cap "X3b/a" "X3a/a_95_9#" 0.0114535
+cap "X3a/b" "X3a/y" 44.8998
+cap "X3a/b" "c0" 0.553361
+cap "X3b/a" "X3b/b" -2.84217e-14
+cap "X3b/vdd" "X3b/c" -0.0511319
+cap "X3a/c" "X3b/y" 0.191975
+cap "X3a/d" "t0" 0.679747
+cap "X3a/a" "g0" 5.33998
+cap "X3a/d" "X3b/a" 1.14033
+cap "t0" "X3a/a_111_9#" 0.0229073
+cap "X3b/a" "X3a/a_111_9#" 0.0114535
+cap "X3a/a" "X3a/y" 1.39247
+cap "X3a/a" "c0" 0.553361
+cap "X3a/c" "X3b/c" 13.05
+cap "X3b/vdd" "X3b/b" -0.0511319
+cap "X3b/vdd" "X3a/d" 0.0511271
+cap "t0" "X3a/y" 0.0151163
+cap "X3b/a" "X3a/y" 1.96953
+cap "X3b/vdd" "g0" 0.00264734
+cap "X3a/a_47_9#" "X3b/b" 6.26436
+cap "X3a/c" "X3b/b" 1.10672
+cap "X3b/b" "X3a/gnd" 5.94295
+cap "X3b/y" "X3b/b" 0.367968
+cap "X3b/vdd" "X3a/y" 4.70214
+cap "X3a/b" "t0" 0.341764
+cap "X3a/d" "X3b/y" 0.38395
+cap "X3a/b" "X3b/a" 0.570167
+cap "X3a/c" "g0" 1.99345
+cap "X3b/b" "X3a/a_79_9#" 6.26436
+cap "X3a/a_47_9#" "c0" 6.27581
+cap "X3b/y" "g0" 0.0130028
+cap "X3a/a" "t0" 0.341764
+cap "X3a/c" "X3a/y" 9.98722
+cap "X3a/c" "c0" 1.10672
+cap "X3a/a" "X3b/a" 13.617
+cap "X3b/vdd" "X3a/b" -0.0511319
+cap "X3b/b" "X3a/a_95_9#" 6.26436
+cap "c0" "X3a/gnd" 5.95069
+cap "X3b/y" "X3a/y" 42.5921
+cap "X3b/y" "c0" 0.367968
+cap "X3a/d" "X3b/b" 1.10672
+cap "X3b/vdd" "X3a/a" -0.0306792
+cap "c0" "X3a/a_79_9#" 6.27581
+cap "X3b/b" "X3a/a_111_9#" 6.26436
+cap "X3b/c" "X3a/y" 0.276165
+cap "X3a/b" "X3b/y" 0.191975
+cap "X3a/d" "g0" 2.21681
+cap "X3b/vdd" "X3b/a" -0.235236
+cap "c0" "X3a/a_95_9#" 6.27581
+cap "X3b/b" "X3a/y" 5.36483
+cap "X3a/d" "X3a/y" 4.78793
+cap "X3a/a_47_9#" "t0" 0.0229073
+cap "X3b/a" "X3a/a_47_9#" 0.0114535
+cap "X3a/d" "c0" 1.10672
+cap "X3a/a" "X3b/y" 0.191975
+cap "X3a/c" "t0" 0.678486
+cap "X3a/c" "X3b/a" 1.13193
+cap "X3b/a" "X3a/gnd" 0.0116486
+cap "c0" "X3a/a_111_9#" 6.27581
+cap "t0" "X3a/gnd" 0.913701
+cap "g0" "X3a/y" 1.49528
+cap "X3b/y" "t0" 0.00173379
+cap "X3a/b" "X3b/b" 13.6034
+cap "X3b/a" "X3b/y" 1.78136
+cap "X3b/vdd" "X3a/c" -0.0511319
+cap "X3b/y" "c0" 3.34527
+cap "X3c/b" "t0" 0.339873
+cap "X3c/b" "X3c/y" 11.0681
+cap "X3b/a" "X3b/b" 15.8165
+cap "X3o/vdd" "X3b/c" 2.29687
+cap "X3b/y" "t0" 0.0133826
+cap "X3b/a_15_9#" "c0" 6.27581
+cap "X3b/y" "X3c/y" 14.5492
+cap "X3b/a" "X3b/c" 14.4382
+cap "X3o/vdd" "X3c/b" 8.9382
+cap "X3b/a_15_9#" "t0" 0.0229073
+cap "X3b/a_31_9#" "c0" 6.27581
+cap "X3o/vdd" "X3b/y" 12.8249
+cap "X3b/a" "X3c/b" 3.27069
+cap "X3b/b" "X3b/c" 11.3303
+cap "X3b/a_31_9#" "t0" 0.0229073
+cap "X3c/b" "X3o/b" 6.525
+cap "X3a/gnd" "c0" 7.41996
+cap "X3c/y" "X3o/a" 0.317173
+cap "X3b/b" "X3c/b" 13.6034
+cap "X3b/a" "X3b/y" 5.17213
+cap "X3c/y" "c0" 3.71323
+cap "X3o/vdd" "X3o/a" 4.71699
+cap "X3a/gnd" "t0" 1.81104
+cap "X3b/a" "X3b/a_15_9#" 5.82222
+cap "X3b/c" "X3c/b" 1.1084
+cap "X3b/b" "X3b/y" 9.57152
+cap "X3c/y" "t0" 0.0151163
+cap "X3c/a_15_9#" "c0" 6.27581
+cap "X3b/a" "X3o/a" 7.39917
+cap "X3b/a" "X3b/a_31_9#" 6.27009
+cap "X3b/b" "X3b/a_15_9#" 7.64219
+cap "X3b/c" "X3b/y" 18.5695
+cap "X3c/a_15_9#" "t0" 0.0229073
+cap "X3b/a" "c0" 1.10672
+cap "X3b/b" "X3o/a" 20.0793
+cap "X3b/c" "X3b/a_15_9#" 0.00981738
+cap "X3b/b" "X3b/a_31_9#" 6.27581
+cap "X3o/vdd" "X3c/y" 12.9809
+cap "X3b/a" "X3a/gnd" 3.74507
+cap "X3c/b" "X3b/y" 0.916734
+cap "X3b/b" "c0" 0.553361
+cap "X3c/y" "X3o/y" 21.2529
+cap "X3b/a" "t0" 0.683528
+cap "X3b/c" "X3o/a" 1.09473
+cap "X3b/c" "X3b/a_31_9#" 0.0171804
+cap "X3b/b" "X3a/gnd" 7.41891
+cap "X3b/a" "X3c/y" 20.3689
+cap "X3b/c" "c0" 0.553361
+cap "X3b/b" "t0" 0.341764
+cap "X3c/b" "X3o/a" 14.1344
+cap "X3b/a" "X3c/a_15_9#" 0.0114535
+cap "X3b/b" "X3c/y" 3.90112
+cap "X3b/c" "X3a/gnd" 0.0113372
+cap "X3o/vdd" "X3b/a" -0.296594
+cap "X3c/b" "c0" 0.553361
+cap "X3b/y" "X3o/a" 0.23127
+cap "X3b/c" "t0" 0.339873
+cap "X3b/b" "X3c/a_15_9#" 6.26436
+cap "X3b/c" "X3c/y" 0.776623
+cap "X3o/vdd" "X3b/b" 0.562082
+cap "t2" "X3o/y" 1.51064
+cap "X3o/a_95_9#" "t2" 0.00490865
+cap "X3o/d" "c0" 1.10672
+cap "X3c/gnd" "t1" 5.94295
+cap "X3o/c" "t0" 0.683528
+cap "X3o/a" "X3c/a" 6.525
+cap "X3o/b" "X3c/b" 6.525
+cap "X3o/vdd" "X3o/b" 1.26392
+cap "t2" "X3o/a_15_9#" 0.0114535
+cap "t1" "X3o/y" 3.70914
+cap "X3o/a_95_9#" "t1" 2.68473
+cap "X3c/gnd" "c0" 5.95113
+cap "X3o/d" "t0" 0.679747
+cap "X3o/vdd" "g0" -1.18985e-17
+cap "X3o/a" "g1" 0.117353
+cap "X3o/vdd" "X3o/c" 3.27837
+cap "t2" "X3o/a_31_9#" 0.0114535
+cap "c0" "X3o/y" 3.71323
+cap "t1" "X3o/a_15_9#" 6.26436
+cap "X3o/a_95_9#" "c0" 2.68963
+cap "X3c/gnd" "t0" 0.913701
+cap "X3o/b" "g1" 0.118403
+cap "X3o/vdd" "X3o/d" 0.153363
+cap "t0" "X3o/y" 0.0151163
+cap "t2" "X3o/a_47_9#" 0.0114535
+cap "c0" "X3o/a_15_9#" 6.27581
+cap "t1" "X3o/a_31_9#" 6.26436
+cap "X3c/y" "X3o/y" 21.2529
+cap "X3o/a_95_9#" "t0" 0.00981743
+cap "X3o/c" "g1" 1.35926
+cap "X3o/a" "X3o/b" 8.96541
+cap "t0" "X3o/a_15_9#" 0.0229073
+cap "t2" "X3o/a_79_9#" 0.0114535
+cap "c0" "X3o/a_31_9#" 6.27581
+cap "t1" "X3o/a_47_9#" 6.26436
+cap "X3c/b" "X3o/y" 0.191975
+cap "X3o/vdd" "X3o/y" 0.129815
+cap "X3o/a" "g0" 5.05
+cap "X3o/d" "g1" 43.5687
+cap "X3o/a" "X3o/c" 12.699
+cap "t0" "X3o/a_31_9#" 0.0229073
+cap "c0" "X3o/a_47_9#" 6.27581
+cap "t1" "X3o/a_79_9#" 6.26436
+cap "X3c/a" "X3o/y" 0.191975
+cap "X3o/b" "g0" 1.1084
+cap "X3o/a" "t2" 0.567016
+cap "X3o/b" "X3o/c" 22.4073
+cap "t0" "X3o/a_47_9#" 0.0229073
+cap "c0" "X3o/a_79_9#" 6.27581
+cap "g1" "X3o/y" 0.328008
+cap "X3o/a" "t1" 0.553361
+cap "X3o/c" "g0" 2.21681
+cap "X3o/b" "t2" 0.570167
+cap "X3o/b" "X3o/d" 0.0284892
+cap "t0" "X3o/a_79_9#" 0.0229073
+cap "X3o/a" "X3o/y" 1.08409
+cap "X3o/a" "c0" 0.553361
+cap "X3o/b" "t1" 0.553361
+cap "X3o/d" "g0" 2.21681
+cap "X3o/c" "t2" 1.14033
+cap "X3o/c" "X3o/d" -5.68434e-14
+cap "X3o/b" "X3o/y" 0.495341
+cap "X3o/b" "c0" 0.553361
+cap "X3o/c" "t1" 1.10672
+cap "X3o/vdd" "g1" 4.44109
+cap "X3o/a" "t0" 0.341764
+cap "X3o/d" "t2" 1.14033
+cap "g0" "X3o/y" 1.49961
+cap "X3o/c" "X3o/y" 0.0924047
+cap "X3c/gnd" "t2" 0.0116486
+cap "X3o/c" "c0" 1.10672
+cap "X3o/d" "t1" 1.10672
+cap "X3o/a" "X3c/b" 0.0676231
+cap "X3o/b" "t0" 0.341764
+cap "X3o/vdd" "X3o/a" 0.728222
+cap "X4a/y" "X4a/e" 11.9965
+cap "X4a/a" "g1" 0.115672
+cap "X4a/c" "X4a/e" 9.52013
+cap "X3o/a" "g0" 2.72077
+cap "X4a/b" "X4a/y" 14.1083
+cap "X4a/a" "X4a/d" 9.38722
+cap "X4a/b" "X4a/c" 9.80969
+cap "X4a/vdd" "X3o/y" 0.129815
+cap "X4a/vdd" "X3o/c" -0.0511319
+cap "X4a/e" "g1" 1.37511
+cap "X4a/a_15_9#" "X4a/e" 6.27581
+cap "X4a/y" "X3o/d" 0.191975
+cap "X4a/b" "g1" 0.114412
+cap "X4a/a" "g0" 1.33593
+cap "X4a/d" "X4a/e" 9.0491
+cap "X4a/c" "X4a/y" 12.3137
+cap "X4a/b" "X4a/a_15_9#" 7.10113
+cap "X4a/b" "X4a/d" 18.2689
+cap "X4a/vdd" "X3o/b" -0.0511319
+cap "X3o/d" "g1" 17.2042
+cap "X4a/y" "g1" 0.317606
+cap "X4a/a_31_9#" "X4a/e" 12.8477
+cap "X4a/c" "g1" 0.6614
+cap "X4a/b" "g0" 0.223362
+cap "X4a/d" "X3o/d" 13.05
+cap "X4a/b" "X4a/a_31_9#" 2.69291
+cap "X4a/d" "X4a/y" 9.38722
+cap "X4a/c" "X4a/a_15_9#" 3.72409
+cap "X4a/a" "X3o/a_95_9#" 0.0130899
+cap "X4a/c" "X4a/d" 9.39255
+cap "X4a/vdd" "X3o/a" -0.0306792
+cap "X4a/y" "g0" 0.387039
+cap "X3o/a_95_9#" "X4a/e" 3.58618
+cap "X4a/c" "g0" 0.884202
+cap "X4a/d" "g1" 20.442
+cap "X4a/y" "X4a/a_31_9#" 0.00988166
+cap "X4a/b" "X4a/a_47_9#" 4.03445
+cap "X4a/d" "X4a/a_15_9#" 0.058052
+cap "X4a/c" "X4a/a_31_9#" 1.61182
+cap "X4a/a" "X3o/a_111_9#" 0.0229073
+cap "X4a/b" "X3o/a_95_9#" 3.57963
+cap "X4a/vdd" "X4a/a" -0.235236
+cap "X3o/a_111_9#" "X4a/e" 6.27581
+cap "X4a/y" "X4a/a_47_9#" 15.099
+cap "X4a/d" "g0" 0.22
+cap "X4a/a" "X3o/gnd" -0.0701574
+cap "X4a/vdd" "X4a/e" 5.3429
+cap "X4a/d" "X4a/a_31_9#" 7.93209
+cap "X4a/c" "X4a/a_47_9#" 2.41773
+cap "X4a/c" "X3o/a_95_9#" 0.00654487
+cap "X4a/b" "X3o/a_111_9#" 6.26436
+cap "X4a/a" "X3o/y" 0.749595
+cap "X4a/vdd" "X4a/b" 0.562082
+cap "X3o/gnd" "X4a/e" -0.002167
+cap "X3o/y" "X4a/e" 4.09718
+cap "X4a/d" "X4a/a_47_9#" 0.0229073
+cap "X4a/vdd" "X3o/d" -0.0511319
+cap "X4a/c" "X3o/a_111_9#" 0.0114535
+cap "X4a/vdd" "X4a/y" 6.09164
+cap "X4a/b" "X3o/y" 3.90112
+cap "X4a/vdd" "X4a/c" 2.39395
+cap "X3o/b" "X4a/a" 0.341764
+cap "X4a/y" "X3o/gnd" -6.73073e-16
+cap "X3o/b" "X4a/e" 0.553361
+cap "X3o/y" "X4a/y" 42.5057
+cap "X4a/vdd" "g1" 4.37159
+cap "X4a/c" "X3o/y" 1.69828
+cap "X3o/c" "X4a/y" 0.191975
+cap "X3o/a" "X4a/a" 13.3918
+cap "X4a/vdd" "X4a/d" 1.99795
+cap "X3o/c" "X4a/c" 13.05
+cap "X3o/b" "X4a/b" 13.6034
+cap "X3o/y" "g1" 0.326275
+cap "X4a/vdd" "g0" 0.00264734
+cap "X3o/c" "g1" 0.519137
+cap "X3o/a" "X4a/e" 0.553361
+cap "X4a/d" "X3o/y" 0.191975
+cap "X3o/b" "X4a/y" 0.191975
+cap "X3o/a" "X4a/b" 0.553361
+cap "X3o/b" "X4a/c" 0.570167
+cap "X3o/y" "g0" 1.49528
+cap "X3o/b" "g1" 0.118403
+cap "X4a/a" "X4a/e" 9.94184
+cap "X3o/a" "X4a/y" 0.191975
+cap "X4a/a" "X4a/b" 14.7129
+cap "X3o/a" "X4a/c" 0.567016
+cap "X3o/a" "g1" 0.117773
+cap "X4a/b" "X4a/e" 9.11151
+cap "X3o/b" "g0" 1.1084
+cap "X4a/a" "X4a/y" 22.6458
+cap "X4a/a" "X4a/c" 9.44058
+cap "X4a/a_127_9#" "t3" 0.0229073
+cap "X4a/a_143_9#" "n4a" 6.27581
+cap "X4a/y" "t1" 0.896545
+cap "X4a/c" "t3" 0.341764
+cap "X4a/b" "g0" 1.1084
+cap "X4a/a" "g1" 0.115672
+cap "X4a/a_143_9#" "t3" 0.0229073
+cap "X4a/y" "n4a" 0.896545
+cap "X4a/b" "t2" 0.560084
+cap "X4a/a" "g0" 5.66738
+cap "X4a/y" "t3" 0.00327248
+cap "X4a/b" "t1" 0.553361
+cap "X4a/a" "t2" 0.558823
+cap "X4b/vdd" "g1" 4.05999
+cap "X4a/b" "n4a" 0.553361
+cap "X4a/a" "t1" 0.553361
+cap "X4b/vdd" "g0" 2.34838e-17
+cap "X4a/a_95_9#" "t2" 3.76091
+cap "X4a/d" "g1" 46.4932
+cap "X4a/a" "n4a" 0.553361
+cap "X4a/a_111_9#" "t2" 3.76091
+cap "X4a/a_63_9#" "t2" 3.76091
+cap "X4a/b" "t3" 0.341764
+cap "X4a/a_95_9#" "t1" 6.27581
+cap "X4a/d" "g0" 1.99345
+cap "X4a/e" "g1" 3.38679
+cap "X4a/a_111_9#" "t1" 6.27581
+cap "X4a/a_63_9#" "t1" 6.27581
+cap "X4a/gnd" "t2" 3.5681
+cap "X4a/a" "t3" 0.341764
+cap "X4a/d" "t2" 1.11681
+cap "X4a/a_95_9#" "n4a" 6.27581
+cap "X4a/e" "g0" 2.21681
+cap "X4a/c" "g1" 1.51937
+cap "X4a/a_111_9#" "n4a" 6.27581
+cap "X4a/a_63_9#" "n4a" 6.27581
+cap "X4a/gnd" "t1" 5.9546
+cap "X4a/d" "t1" 1.10672
+cap "X4a/e" "t2" 1.12017
+cap "X4a/a_95_9#" "t3" 0.0229073
+cap "X4a/c" "g0" 1.1084
+cap "X4a/a_111_9#" "t3" 0.0229073
+cap "X4a/a_127_9#" "t2" 3.76091
+cap "X4a/a_63_9#" "t3" 0.0229073
+cap "X4a/d" "n4a" 1.10672
+cap "X4a/e" "t1" 1.10672
+cap "X4a/gnd" "n4a" 5.95286
+cap "X4a/c" "t2" 0.560084
+cap "X4a/a_127_9#" "t1" 6.27581
+cap "X4a/a_143_9#" "t2" 3.76091
+cap "X4a/e" "n4a" 1.10672
+cap "X4a/c" "t1" 0.553361
+cap "X4a/gnd" "t3" 0.913701
+cap "X4a/d" "t3" 0.678486
+cap "X4a/a_127_9#" "n4a" 6.27581
+cap "X4a/a_143_9#" "t1" 6.27581
+cap "X4a/y" "t2" 0.537272
+cap "X4a/c" "n4a" 0.553361
+cap "X4a/e" "t3" 0.679747
+cap "X4a/b" "g1" 0.116302
+cap "X4a/d" "X4b/y" 0.191975
+cap "X4b/a_79_9#" "X4b/b" 0.00818109
+cap "X4b/c" "X4a/y" 3.00866
+cap "X4b/b" "X4b/y" 10.6251
+cap "n4a" "X4a/y" 2.81669
+cap "g1" "X4b/y" 0.326275
+cap "X4b/y" "X4b/vdd" 4.47781
+cap "X4b/b" "X4b/a_15_9#" 0.0130892
+cap "n4a" "X4b/a_79_9#" 4.48272
+cap "X4b/y" "X4b/a_31_9#" 2.20994
+cap "X4b/c" "X4b/y" 22.1057
+cap "n4a" "X4b/y" 2.60933
+cap "X4b/y" "X4a/a" 0.191975
+cap "X4a/y" "X4b/a" 0.699555
+cap "X4a/c" "g1" 0.126276
+cap "X4a/c" "X4b/vdd" -0.0511319
+cap "X4b/y" "X4b/a_47_9#" 6.2693
+cap "X4b/c" "X4b/a_15_9#" 5.91783
+cap "g1" "X4a/e" 0.252571
+cap "X4b/d" "X4a/y" 1.68725
+cap "X4b/a_79_9#" "X4b/a" 0.0163624
+cap "n4a" "X4b/a_15_9#" 6.28236
+cap "X4a/b" "X4b/b" 13.05
+cap "X4a/c" "X4b/c" 13.05
+cap "X4a/e" "X4b/vdd" 0.0511271
+cap "X4b/y" "X4b/a" 23.0403
+cap "X4a/b" "X4b/vdd" -0.0511319
+cap "X4b/y" "X4a/gnd" 5.94295
+cap "X4b/a_15_9#" "X4b/a" 0.0229073
+cap "g1" "X4a/d" 4.24145
+cap "X4a/d" "X4b/vdd" -0.0511319
+cap "X4b/d" "X4b/y" 11.5572
+cap "g1" "X4b/vdd" 4.76098
+cap "g1" "X4b/b" 0.116722
+cap "X4b/b" "X4b/vdd" 0.562082
+cap "X4b/b" "X4b/a_31_9#" 0.026996
+cap "X4b/b" "X4b/c" 9.27546
+cap "n4a" "X4b/b" 0.555042
+cap "g1" "X4b/c" 1.01294
+cap "X4b/c" "X4b/vdd" 2.39395
+cap "X4b/vdd" "X4a/a" -0.0306792
+cap "X4b/b" "X4b/a_47_9#" 0.0114535
+cap "n4a" "X4b/a_31_9#" 6.29381
+cap "X4b/c" "X4b/a_31_9#" 0.00123499
+cap "n4a" "X4b/c" 0.553361
+cap "X4b/b" "X4b/a" 13.7859
+cap "g1" "X4b/a" 0.117773
+cap "X4b/vdd" "X4b/a" -0.235236
+cap "X4a/d" "X4b/d" 13.05
+cap "X4a/y" "X4b/y" 42.5057
+cap "X4b/b" "X4a/gnd" 0.0116486
+cap "X4b/a_31_9#" "X4b/a" 0.0229073
+cap "n4a" "X4b/a_47_9#" 6.27581
+cap "g1" "X4b/d" 35.923
+cap "X4b/b" "X4b/d" 15.1223
+cap "X4b/c" "X4b/a" 10.3376
+cap "X4b/d" "X4b/vdd" 1.88792
+cap "n4a" "X4b/a" 0.553361
+cap "X4a/a" "X4b/a" 13.05
+cap "X4b/a_79_9#" "X4b/y" 4.47454
+cap "X4b/a_47_9#" "X4b/a" 0.0229073
+cap "n4a" "X4b/d" 1.10672
+cap "n4a" "X4a/gnd" 5.95069
+cap "X4b/c" "X4b/d" 9.38722
+cap "X4b/d" "X4a/a" 0.420945
+cap "X4a/c" "X4b/y" 0.191975
+cap "X4a/gnd" "X4b/a" 0.843543
+cap "X4b/d" "X4b/a" 10.9459
+cap "X4a/e" "X4b/y" 0.38395
+cap "X4a/b" "X4b/y" 0.191975
+cap "g1" "X4a/y" 0.317606
+cap "X4b/b" "X4a/y" 2.48189
+cap "X4a/y" "X4b/vdd" 0.129815
+cap "X4c/a" "X4c/b" 14.1117
+cap "X4b/a" "X4c/c" 0.117773
+cap "X4c/b" "n4b" 0.553361
+cap "X4c/a" "n4a" 0.553361
+cap "X4c/y" "X4c/a_31_9#" 7.45391
+cap "X4c/c" "X4b/d" 22.8345
+cap "X4b/b" "X4c/y" 0.191975
+cap "X4c/a" "X4c/c" 0.914227
+cap "X4b/vdd" "X4b/b" -0.0511319
+cap "X4c/b" "n4a" 0.553361
+cap "X4c/y" "X4c/gnd" 0.895727
+cap "X4c/c" "n4b" 0.553361
+cap "X4b/a" "X4c/y" 0.191975
+cap "X4c/a" "X4b/a_79_9#" 0.00654495
+cap "X4b/y" "X4c/a" 0.749595
+cap "X4c/b" "X4c/c" 0.00838823
+cap "X4b/vdd" "X4b/a" -0.0306792
+cap "X4c/c" "n4a" 0.553361
+cap "X4c/y" "X4b/d" 0.38395
+cap "X4b/a_79_9#" "n4b" 1.78982
+cap "X4b/vdd" "X4b/d" 0.0511271
+cap "X4c/a" "X4c/y" 22.9572
+cap "X4c/a" "X4b/a_95_9#" 0.0229073
+cap "X4c/b" "X4b/a_79_9#" 0.00327243
+cap "X4b/y" "n4b" 3.70914
+cap "X4b/vdd" "X4c/a" -0.235236
+cap "X4b/a_79_9#" "n4a" 1.79309
+cap "X4c/y" "n4b" 2.60933
+cap "X4b/y" "X4c/b" 1.70521
+cap "X4b/y" "n4a" 3.71323
+cap "X4b/a_95_9#" "n4b" 6.26436
+cap "X4c/b" "X4c/y" 21.664
+cap "X4c/a" "X4b/a_111_9#" 0.0229073
+cap "X4c/b" "X4b/a_95_9#" 0.0114535
+cap "X4b/c" "X4c/a" 0.341764
+cap "X4b/vdd" "X4c/b" 0.565423
+cap "X4c/y" "n4a" 2.60933
+cap "X4b/a_95_9#" "n4a" 6.27581
+cap "X4b/y" "X4c/c" 0.521717
+cap "X4b/a_111_9#" "n4b" 6.26436
+cap "X4c/b" "X4b/a_111_9#" 0.0114535
+cap "X4b/c" "n4b" 0.553361
+cap "X4b/c" "X4c/b" 0.574475
+cap "X4c/c" "X4c/y" 11.7947
+cap "X4b/vdd" "X4c/c" 8.75948
+cap "X4b/a_111_9#" "n4a" 6.27581
+cap "X4b/c" "n4a" 0.553361
+cap "X4c/a" "X4c/a_15_9#" 0.0229073
+cap "X4b/y" "X4c/y" 42.5057
+cap "X4b/c" "X4c/c" 13.8559
+cap "X4c/a_15_9#" "n4b" 6.29708
+cap "X4b/y" "X4b/vdd" 0.129815
+cap "X4c/a" "X4c/a_31_9#" 0.0229073
+cap "X4c/b" "X4c/a_15_9#" 0.847411
+cap "X4b/vdd" "X4c/y" 5.83599
+cap "X4c/a_15_9#" "n4a" 6.27581
+cap "X4b/b" "X4c/a" 0.341764
+cap "X4c/a_31_9#" "n4b" 6.27581
+cap "X4b/b" "n4b" 0.553361
+cap "X4b/c" "X4c/y" 0.191975
+cap "X4c/a" "X4c/gnd" -0.066885
+cap "X4c/a_31_9#" "n4a" 6.27581
+cap "X4b/a" "X4c/a" 13.3918
+cap "X4b/b" "X4c/b" 13.6245
+cap "X4b/vdd" "X4b/c" -0.0511319
+cap "X4b/b" "n4a" 0.553361
+cap "X4c/gnd" "n4b" 0.896545
+cap "X4b/a" "n4b" 0.553361
+cap "X4c/gnd" "n4a" 0.894378
+cap "X4b/a" "X4c/b" 0.571324
+cap "X4b/b" "X4c/c" 0.118403
+cap "X4b/a" "n4a" 0.553361
+cap "X4c/y" "X4c/a_15_9#" 0.00741085
+cap "X4c/a" "n4b" 0.553361
+cap "X4c/a" "X4d/a" 13.05
+cap "X4c/b" "X4d/b" 13.05
+cap "X4c/vdd" "X4d/b" -0.102264
+cap "X4o/a" "X4d/a" 13.05
+cap "X4o/c" "X4c/vdd" 2.59845
+cap "X4o/d" "X4d/a_15_9#" 2.17068
+cap "X4o/a" "X4o/b" 14.7129
+cap "X4o/a" "X4d/b" 0.553361
+cap "X4o/d" "X4o/y" 42.5307
+cap "X4o/a" "X4o/c" 9.44058
+cap "X4d/a" "X4d/b" -13.05
+cap "X4o/b" "X4d/b" 13.6034
+cap "X4o/c" "X4d/a" 0.0105036
+cap "X4o/d" "X4o/a_15_9#" 0.103864
+cap "X4o/d" "X4o/e" 1.42109e-14
+cap "X4o/b" "X4o/c" 9.25129
+cap "X4o/d" "X4o/a_31_9#" 7.93676
+cap "X4o/d" "X4c/b" 0.191975
+cap "X4o/d" "X4c/vdd" 9.35103
+cap "X4o/c" "X4d/b" 0.574475
+cap "X4o/a" "X4o/gnd" 6.61488
+cap "X4o/y" "X4o/e" -13.05
+cap "X4o/d" "X4c/c" 0.38395
+cap "X4o/d" "X4c/a" 0.191975
+cap "X4o/gnd" "X4d/a" 1.13816
+cap "X4o/b" "X4o/gnd" 6.52236
+cap "X4o/a" "X4o/d" 11.7816
+cap "X4o/y" "X4c/vdd" 0.129815
+cap "X4o/d" "X4d/a" 34.6995
+cap "X4o/a" "X4d/a_15_9#" 5.82754
+cap "X4o/c" "X4o/gnd" 2.82128
+cap "X4o/d" "X4c/y" 13.05
+cap "X4o/b" "X4o/d" 20.3192
+cap "X4o/e" "X4c/vdd" 0.153363
+cap "X4o/d" "X4d/b" 9.72709
+cap "X4o/b" "X4d/a_15_9#" 5.81691
+cap "X4o/c" "X4o/d" 9.77888
+cap "X4o/a" "X4o/y" 11.5037
+cap "X4c/b" "X4c/vdd" -0.0511319
+cap "X4o/y" "X4d/a" 0.191975
+cap "X4o/c" "X4d/a_15_9#" 0.0106354
+cap "X4c/vdd" "X4c/c" 0.0511271
+cap "X4o/b" "X4o/y" 4.72767
+cap "X4c/a" "X4c/vdd" -0.0306792
+cap "X4o/y" "X4d/b" 0.191975
+cap "X4o/a" "X4c/vdd" -0.235236
+cap "X4o/b" "X4o/a_15_9#" 1.27359
+cap "X4o/gnd" "X4o/d" 0.90552
+cap "X4o/c" "X4o/y" 1.18341
+cap "X4c/y" "X4c/vdd" -0.0511319
+cap "X4c/vdd" "X4d/a" -0.265915
+cap "X4o/b" "X4c/vdd" 0.562082
+cap "X4o/c" "X4o/a_15_9#" 2.65609
+cap "X1a/vdd" "X1a/y" 0.112589
+cap "X1a/vdd" "X1o/y" 0.225178
+cap "X1a/vdd" "X2a/y" 0.112589
+cap "X2a/vdd" "X2b/y" 0.225178
+cap "X2o/y" "X2a/vdd" 0.112589
+cap "X3a/y" "X2b/vdd" 0.1528
+cap "X3a/vdd" "X3a/y" 0.1528
+cap "X3a/vdd" "X3b/y" 0.112589
+cap "X3a/vdd" "X3c/y" 0.225178
+cap "X3c/vdd" "X3o/y" 0.1528
+cap "X3o/y" "X3o/vdd" 0.1528
+cap "X4a/y" "X3o/vdd" 0.1528
+cap "X4b/y" "X4a/vdd" 0.1528
+cap "X4a/vdd" "X4a/y" 0.1528
+cap "X4c/vdd" "X4b/y" 0.1528
+cap "X4c/vdd" "X4c/y" 0.112589
+cap "X4d/y" "X4o/vdd" 0.225178
+cap "X4o/y" "X4o/vdd" 0.1528
+merge "X4d/gnd" "X4o/gnd" -4941.2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7344 -2616 0 0 0 0 0 0 0 0 0 0
+merge "X4o/gnd" "X4c/gnd"
+merge "X4c/gnd" "X4b/gnd"
+merge "X4b/gnd" "X4a/gnd"
+merge "X4a/gnd" "X3o/gnd"
+merge "X3o/gnd" "X3c/gnd"
+merge "X3c/gnd" "X3b/gnd"
+merge "X3b/gnd" "X3a/gnd"
+merge "X3a/gnd" "X2o/gnd"
+merge "X2o/gnd" "X2b/gnd"
+merge "X2b/gnd" "X2a/gnd"
+merge "X2a/gnd" "X1o/gnd"
+merge "X1o/gnd" "X1a/gnd"
+merge "X1a/gnd" "gnd"
+merge "X2o/c" "gbar1" -134.245 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "X4b/c" "X4a/b" -892.1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -150 -120 0 0 -1000 -400 0 0 0 0
+merge "X4a/b" "X3b/b"
+merge "X3b/b" "X3a/b"
+merge "X3a/b" "X2b/a"
+merge "X2b/a" "X2a/b"
+merge "X2a/b" "t1"
+merge "X3o/b" "X3b/y" -259.753 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "X3b/y" "n3b"
+merge "X1o/b" "gbar0" -134.041 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "X4b/d" "X3b/c" -710.865 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -75 -60 0 0 -2500 -1000 0 0 0 0
+merge "X3b/c" "X2b/b"
+merge "X2b/b" "g0"
+merge "X4b/vdd" "vdd" -9718.39 0 0 0 0 -4758 -1664 0 0 0 0 0 0 0 0 -7344 -2616 0 0 0 0 0 0 0 0 0 0
+merge "vdd" "X4o/vdd"
+merge "X4o/vdd" "X4c/vdd"
+merge "X4c/vdd" "X4d/vdd"
+merge "X4d/vdd" "X4a/vdd"
+merge "X4a/vdd" "X3o/vdd"
+merge "X3o/vdd" "X3c/vdd"
+merge "X3c/vdd" "X3b/vdd"
+merge "X3b/vdd" "X3a/vdd"
+merge "X3a/vdd" "X2o/vdd"
+merge "X2o/vdd" "X2b/vdd"
+merge "X2b/vdd" "X2a/vdd"
+merge "X2a/vdd" "X1o/vdd"
+merge "X1o/vdd" "X1a/vdd"
+merge "X3o/d" "gbar2" -108.401 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "X4a/a" "X3a/a" -642.313 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -100 -80 0 0 -1500 -600 0 0 0 0
+merge "X3a/a" "X2a/a"
+merge "X2a/a" "X1a/a"
+merge "X1a/a" "t0"
+merge "X4o/e" "gbar3" -82.5054 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "X4d/a" "X4c/a" -494.463 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -100 -80 0 0 -500 -200 0 0 0 0
+merge "X4c/a" "X4b/a"
+merge "X4b/a" "X4a/d"
+merge "X4a/d" "t3"
+merge "X4c/b" "X4b/b" -739.67 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -150 -120 0 0 -1000 -400 0 0 0 0
+merge "X4b/b" "X4a/c"
+merge "X4a/c" "X3c/a"
+merge "X3c/a" "X3b/a"
+merge "X3b/a" "X3a/c"
+merge "X3a/c" "t2"
+merge "X4c/c" "X3c/b" -693.99 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 -2000 -800 0 0 0 0
+merge "X3c/b" "g1"
+merge "X2o/a" "X2a/y" -288.039 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "X2a/y" "n2a"
+merge "X4a/e" "X3a/d" -624.134 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -100 -80 0 0 -1500 -600 0 0 0 0
+merge "X3a/d" "X2a/c"
+merge "X2a/c" "X1a/b"
+merge "X1a/b" "c0"
+merge "X4d/y" "X4o/d" -317.534 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "X4o/d" "n4d"
+merge "X1o/y" "c1" -211.082 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "X4o/y" "c4" -133.896 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "X3o/a" "X3a/y" -352.149 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "X3a/y" "n3a"
+merge "X3o/c" "X3c/y" -286.544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "X3c/y" "n3c"
+merge "X4o/b" "X4b/y" -352.813 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 -500 -200 0 0 0 0
+merge "X4b/y" "n4b"
+merge "X4o/a" "X4a/y" -380.313 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 -1500 -600 0 0 0 0
+merge "X4a/y" "n4a"
+merge "X4o/c" "X4c/y" -269.065 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "X4c/y" "n4c"
+merge "X1o/a" "X1a/y" -308.26 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "X1a/y" "n1a"
+merge "X2o/b" "X2b/y" -322.573 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "X2b/y" "n2b"
+merge "X4d/b" "g2" -134.041 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "X2o/y" "c2" -185.595 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "X3o/y" "c3" -159.791 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0

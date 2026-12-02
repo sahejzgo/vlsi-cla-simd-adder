@@ -1,0 +1,69 @@
+* NGSPICE file created from L_nand4.ext - technology: scmos
+
+.subckt L_nand4 a b c d y vdd gnd
+M1000 vdd a y vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.729p ps=3.42u
+M1001 a_79_9# d gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1002 vdd d y vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.567p ps=2.16u
+M1003 a_95_9# c a_79_9# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1004 y d vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.567p ps=2.16u
+M1005 a_111_9# b a_95_9# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1006 y a vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0.729p pd=3.42u as=0.567p ps=2.16u
+M1007 a_15_9# a y Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1008 y a a_111_9# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1009 vdd c y vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.567p ps=2.16u
+M1010 a_31_9# b a_15_9# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1011 vdd b y vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.567p ps=2.16u
+M1012 a_47_9# c a_31_9# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1013 y b vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.567p ps=2.16u
+M1014 gnd d a_47_9# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1015 y c vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=2.16u as=0.567p ps=2.16u
+C0 a gnd 0.002259f
+C1 c d 0.373811f
+C2 b y 0.035113f
+C3 a_95_9# gnd 3.97e-19
+C4 a c 0.019137f
+C5 vdd d 0.508321f
+C6 vdd a 0.422184f
+C7 a_31_9# gnd 3.97e-19
+C8 y gnd 0.110251f
+C9 b gnd 0.002259f
+C10 c y 0.035113f
+C11 a_111_9# gnd 3.97e-19
+C12 vdd y 0.711562f
+C13 b c 0.373802f
+C14 a d 0.019146f
+C15 vdd b 0.472111f
+C16 a_47_9# gnd 3.97e-19
+C17 c gnd 0.002259f
+C18 d y 0.035728f
+C19 b d 0.018851f
+C20 a y 0.301872f
+C21 a b 0.374097f
+C22 vdd c 0.488048f
+C23 a_79_9# gnd 3.97e-19
+C24 a_15_9# gnd 3.97e-19
+C25 d gnd 0.003467f
+C26 gnd 0 0.571975f
+C27 y 0 2.3771f
+C28 d 0 1.97674f
+C29 c 0 1.24305f
+C30 b 0 1.20814f
+C31 a 0 1.84678f
+C32 vdd 0 16.6539f
+.ends

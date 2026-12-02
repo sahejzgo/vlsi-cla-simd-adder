@@ -1,0 +1,27 @@
+* NGSPICE file created from L_nand2.ext - technology: scmos
+
+.subckt L_nand2 a b y vdd gnd
+M1000 y b vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+M1001 vdd a y vdd CMOSP w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1002 a_15_9# a y Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1003 gnd b a_15_9# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+C0 y gnd 0.055126f
+C1 a y 0.14048f
+C2 vdd a 0.181218f
+C3 b y 0.015752f
+C4 a gnd 0.00113f
+C5 vdd b 0.200495f
+C6 b gnd 0.001733f
+C7 a_15_9# gnd 3.97e-19
+C8 vdd y 0.25879f
+C9 a b 0.113973f
+C10 gnd 0 0.22383f
+C11 y 0 0.870762f
+C12 b 0 0.797306f
+C13 a 0 0.759522f
+C14 vdd 0 5.71225f
+.ends

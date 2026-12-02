@@ -1,0 +1,57 @@
+timestamp 1794581455
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use L_inv Xo 1 0 72 0 1 0
+use L_nand2 Xn 1 0 28 0 1 0
+use L_inv Xm 1 0 0 0 1 0
+port "cout0" 1 30 48 35 53 m2
+port "simd_mode" 2 2 48 7 53 m2
+port "cin1" 3 74 93 79 98 m2
+port "gnd" 5 0 0 100 6 m1
+port "vdd" 4 0 152 100 158 m1
+node "cout0" 0 82.3521 30 48 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "simd_mode" 0 108.247 2 48 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "cin1" 0 108.247 74 93 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "nb" 3 377.618 39 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 715 306 200 90 0 0 0 0
+node "modeb" 4 373.7 2 93 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 760 324 165 76 0 0 0 0
+node "gnd" 1 401.964 0 0 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 600 212 0 0 0 0 0 0 0 0 0 0
+node "vdd" 1 401.964 0 152 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 600 212 0 0 0 0 0 0 0 0 0 0
+cap "nb" "cout0" 0.338116
+cap "gnd" "modeb" 6.06538
+cap "gnd" "nb" 7.10722
+cap "modeb" "nb" 147.555
+cap "modeb" "simd_mode" 9.04828
+cap "modeb" "cout0" 21.7602
+cap "Xm/a" "Xo/a" 0.191975
+cap "Xn/a" "Xn/b" -12.5182
+cap "Xn/a" "Xo/a" 34.4568
+cap "Xm/vdd" "Xo/y" -0.0511319
+cap "Xn/b" "Xo/a" 66.9441
+cap "Xn/b" "Xo/gnd" 4.5781
+cap "Xo/a" "Xo/gnd" 5.54159
+cap "Xo/a" "Xn/a_15_9#" 2.19195
+cap "Xo/a" "Xo/y" 13.05
+cap "Xm/vdd" "Xm/a" -0.0306792
+cap "Xm/vdd" "Xn/a" -0.0613583
+cap "Xm/a" "Xn/a" 13.05
+cap "Xm/vdd" "Xn/b" 13.5813
+cap "Xm/a" "Xn/b" 1.52643
+cap "Xm/vdd" "Xo/a" 6.57526
+cap "Xo/vdd" "Xm/y" 0.112589
+cap "Xo/vdd" "Xn/y" 0.225178
+merge "Xm/a" "simd_mode" -134.112 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "Xm/gnd" "Xn/gnd" -426.012 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -600 -236 0 0 0 0 0 0 0 0 0 0
+merge "Xn/gnd" "Xo/gnd"
+merge "Xo/gnd" "gnd"
+merge "Xn/y" "Xo/a" -339.706 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "Xo/a" "nb"
+merge "Xm/vdd" "vdd" -1160.96 0 0 0 0 -732 -256 0 0 0 0 0 0 0 0 -600 -236 0 0 0 0 0 0 0 0 0 0
+merge "vdd" "Xn/vdd"
+merge "Xn/vdd" "Xo/vdd"
+merge "Xn/a" "cout0" -134.082 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "Xm/y" "Xn/b" -281.394 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "Xn/b" "modeb"
+merge "Xo/y" "cin1" -134.092 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0

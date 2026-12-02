@@ -1,0 +1,30 @@
+# Text files: normalise line endings
+*.sp        text eol=lf linguist-language=SPICE linguist-detectable
+*.spice     text eol=lf linguist-language=SPICE linguist-detectable
+*.ext       text eol=lf linguist-detectable=false
+*.mag       text eol=lf linguist-language=Text linguist-detectable=false
+*.tcl       text eol=lf
+*.v         text eol=lf linguist-language=Verilog
+*.xdc       text eol=lf
+*.gtkw      text eol=lf
+*.tech27    text eol=lf linguist-vendored
+*.py        text eol=lf
+*.sh        text eol=lf
+*.tex       text eol=lf
+*.md        text eol=lf
+*.txt       text eol=lf
+*.tsv       text eol=lf
+*.json      text eol=lf
+
+# Generated / data files: keep out of GitHub's language statistics
+models/**                linguist-vendored
+results/measurements/**  linguist-generated
+testbenches/out/**       linguist-generated
+report/tex/stick_cells.tex linguist-generated
+
+# Binary files
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+layouts/**/*.tcl         linguist-generated

@@ -1,0 +1,3 @@
+  s0 T = 1340 ps: pass
+  s0 T = 1335 ps: pass
+TMIN s0 not bracketed (lo=1335, last pass=1335)

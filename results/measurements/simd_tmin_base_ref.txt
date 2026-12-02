@@ -1,0 +1,3 @@
+  base T = 1200 ps: pass
+  base T = 1195 ps: FAIL [(18, 's7')]
+TMIN base 1200 ps

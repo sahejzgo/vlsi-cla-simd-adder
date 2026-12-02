@@ -1,0 +1,10 @@
+  base T = 1500 ps: pass
+  base T = 1490 ps: pass
+  base T = 1480 ps: pass
+  base T = 1470 ps: pass
+  base T = 1460 ps: pass
+  base T = 1450 ps: pass
+  base T = 1440 ps: pass
+  base T = 1430 ps: pass
+  base T = 1420 ps: FAIL [(9, 's7')]
+TMIN base 1430 ps

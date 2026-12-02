@@ -1,0 +1,28 @@
+[dumpfile] "tb_cla4.vcd"
+[timestart] 2390000
+[size] 1300 650
+[pos] 40 40
+*-14.000000 2405000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 200
+-Sahej_Goel-2025112004-PartIII-cla4-registered
+@28
+tb_cla4.clk
+@24
+tb_cla4.ra[3:0]
+tb_cla4.rb[3:0]
+@28
+tb_cla4.rc0
+@24
+tb_cla4.rdut.ia[3:0]
+tb_cla4.rdut.ib[3:0]
+@28
+tb_cla4.rdut.ic0
+@24
+tb_cla4.rdut.ss[3:0]
+@28
+tb_cla4.rdut.sc4
+@24
+tb_cla4.rs[3:0]
+@28
+tb_cla4.rc4

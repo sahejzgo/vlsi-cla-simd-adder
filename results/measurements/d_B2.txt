@@ -1,0 +1,437 @@
+
+q9_up: Q9: A=1111 B=0000, c0 0->1
+  sum 01111 -> 10000   (c4 s3 s2 s1 s0)
+  s0: tpHL =    52.9 ps   final 0.000 V ok
+  s1: tpHL =   192.2 ps   final 0.000 V ok
+  s2: tpHL =   220.3 ps   final 0.000 V ok
+  s3: tpHL =   247.9 ps   final 0.000 V ok
+  c4: tpLH =   168.2 ps   final 1.800 V ok
+
+q9_dn: Q9: A=1111 B=0000, c0 0->1 (reversed)
+  sum 10000 -> 01111   (c4 s3 s2 s1 s0)
+  s0: tpLH =    50.4 ps   final 1.800 V ok
+  s1: tpLH =   180.4 ps   final 1.800 V ok
+  s2: tpLH =   203.5 ps   final 1.800 V ok
+  s3: tpLH =   225.8 ps   final 1.800 V ok
+  c4: tpHL =   157.2 ps   final 0.000 V ok
+
+c0_0111_up: A=0111 B=0000, c0 0->1 (s3 = c3, p3=0)
+  sum 00111 -> 01000   (c4 s3 s2 s1 s0)
+  s0: tpHL =    52.9 ps   final 0.000 V ok
+  s1: tpHL =   192.2 ps   final 0.000 V ok
+  s2: tpHL =   220.4 ps   final 0.000 V ok
+  s3: tpLH =   347.5 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+c0_0111_dn: A=0111 B=0000, c0 0->1 (s3 = c3, p3=0) (reversed)
+  sum 01000 -> 00111   (c4 s3 s2 s1 s0)
+  s0: tpLH =    50.4 ps   final 1.800 V ok
+  s1: tpLH =   180.4 ps   final 1.800 V ok
+  s2: tpLH =   203.5 ps   final 1.800 V ok
+  s3: tpHL =   317.1 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+c0_0011_up: A=0011 B=0000, c0 0->1 (s2 = c2, p2=0)
+  sum 00011 -> 00100   (c4 s3 s2 s1 s0)
+  s0: tpHL =    52.9 ps   final 0.000 V ok
+  s1: tpHL =   192.2 ps   final 0.000 V ok
+  s2: tpLH =   319.5 ps   final 1.800 V ok
+  s3: stays 0   final 0.000 V ok   no glitch past VDD/2
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+c0_0011_dn: A=0011 B=0000, c0 0->1 (s2 = c2, p2=0) (reversed)
+  sum 00100 -> 00011   (c4 s3 s2 s1 s0)
+  s0: tpLH =    50.4 ps   final 1.800 V ok
+  s1: tpLH =   180.4 ps   final 1.800 V ok
+  s2: tpHL =   293.6 ps   final 0.000 V ok
+  s3: stays 0   final 0.000 V ok   no glitch past VDD/2
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+c0_0001_up: A=0001 B=0000, c0 0->1 (s1 = c1, p1=0)
+  sum 00001 -> 00010   (c4 s3 s2 s1 s0)
+  s0: tpHL =    52.9 ps   final 0.000 V ok
+  s1: tpLH =   290.9 ps   final 1.800 V ok
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: stays 0   final 0.000 V ok   no glitch past VDD/2
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+c0_0001_dn: A=0001 B=0000, c0 0->1 (s1 = c1, p1=0) (reversed)
+  sum 00010 -> 00001   (c4 s3 s2 s1 s0)
+  s0: tpLH =    50.4 ps   final 1.800 V ok
+  s1: tpHL =   269.2 ps   final 0.000 V ok
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: stays 0   final 0.000 V ok   no glitch past VDD/2
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+g0_a_fast_up: B=0001 c0=0, A 1110->1111 (via g0; s3 p3=1)
+  sum 01111 -> 10000   (c4 s3 s2 s1 s0)
+  s0: tpHL =   242.5 ps   final 0.000 V ok
+  s1: tpHL =   223.5 ps   final 0.000 V ok
+  s2: tpHL =   418.9 ps   final 0.000 V ok
+  s3: tpHL =   468.4 ps   final 0.000 V ok
+  c4: tpLH =   418.5 ps   final 1.800 V ok
+
+g0_a_fast_dn: B=0001 c0=0, A 1110->1111 (via g0; s3 p3=1) (reversed)
+  sum 10000 -> 01111   (c4 s3 s2 s1 s0)
+  s0: tpLH =   252.6 ps   final 1.800 V ok
+  s1: tpLH =   204.2 ps   final 1.800 V ok
+  s2: tpLH =   419.3 ps   final 1.800 V ok
+  s3: tpLH =   479.9 ps   final 1.800 V ok
+  c4: tpHL =   456.2 ps   final 0.000 V ok
+
+g0_a_slow_up: B=0001 c0=0, A 0110->0111 (via g0; s3 p3=0)
+  sum 00111 -> 01000   (c4 s3 s2 s1 s0)
+  s0: tpHL =   242.5 ps   final 0.000 V ok
+  s1: tpHL =   223.5 ps   final 0.000 V ok
+  s2: tpHL =   414.8 ps   final 0.000 V ok
+  s3: tpLH =   564.3 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+g0_a_slow_dn: B=0001 c0=0, A 0110->0111 (via g0; s3 p3=0) (reversed)
+  sum 01000 -> 00111   (c4 s3 s2 s1 s0)
+  s0: tpLH =   252.6 ps   final 1.800 V ok
+  s1: tpLH =   204.2 ps   final 1.800 V ok
+  s2: tpLH =   418.7 ps   final 1.800 V ok
+  s3: tpHL =   570.1 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+g0_b_fast_up: A=1111 c0=0, B 0000->0001 (via g0 from b0)
+  sum 01111 -> 10000   (c4 s3 s2 s1 s0)
+  s0: tpHL =   253.8 ps   final 0.000 V ok
+  s1: tpHL =   231.3 ps   final 0.000 V ok
+  s2: tpHL =   426.8 ps   final 0.000 V ok
+  s3: tpHL =   476.2 ps   final 0.000 V ok
+  c4: tpLH =   426.4 ps   final 1.800 V ok
+
+g0_b_fast_dn: A=1111 c0=0, B 0000->0001 (via g0 from b0) (reversed)
+  sum 10000 -> 01111   (c4 s3 s2 s1 s0)
+  s0: tpLH =   266.2 ps   final 1.800 V ok
+  s1: tpLH =   220.1 ps   final 1.800 V ok
+  s2: tpLH =   436.7 ps   final 1.800 V ok
+  s3: tpLH =   497.3 ps   final 1.800 V ok
+  c4: tpHL =   473.5 ps   final 0.000 V ok
+
+g1_a_up: B=0010 c0=0, A 1100->1110 (via g1 -> c2..c4)
+  sum 01110 -> 10000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpHL =   242.1 ps   final 0.000 V ok
+  s2: tpHL =   275.2 ps   final 0.000 V ok
+  s3: tpHL =   448.7 ps   final 0.000 V ok
+  c4: tpLH =   397.2 ps   final 1.800 V ok
+
+g1_a_dn: B=0010 c0=0, A 1100->1110 (via g1 -> c2..c4) (reversed)
+  sum 10000 -> 01110   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpLH =   256.1 ps   final 1.800 V ok
+  s2: tpLH =   227.4 ps   final 1.800 V ok
+  s3: tpLH =   417.3 ps   final 1.800 V ok
+  c4: tpHL =   387.3 ps   final 0.000 V ok
+
+g2_a_up: B=0100 c0=0, A 1000->1100 (via g2 -> c3, c4)
+  sum 01100 -> 10000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: tpHL =   242.2 ps   final 0.000 V ok
+  s3: tpHL =   338.6 ps   final 0.000 V ok
+  c4: tpLH =   380.7 ps   final 1.800 V ok
+
+g2_a_dn: B=0100 c0=0, A 1000->1100 (via g2 -> c3, c4) (reversed)
+  sum 10000 -> 01100   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: tpLH =   255.9 ps   final 1.800 V ok
+  s3: tpLH =   258.2 ps   final 1.800 V ok
+  c4: tpHL =   331.5 ps   final 0.000 V ok
+
+p0_fast_up: B=0000 c0=1, A 1110->1111 (via t0; s3 p3=1)
+  sum 01111 -> 10000   (c4 s3 s2 s1 s0)
+  s0: tpHL =   259.4 ps   final -0.000 V ok
+  s1: tpHL =   357.7 ps   final 0.000 V ok
+  s2: tpHL =   400.8 ps   final 0.000 V ok
+  s3: tpHL =   450.2 ps   final 0.000 V ok
+  c4: tpLH =   398.2 ps   final 1.800 V ok
+
+p0_fast_dn: B=0000 c0=1, A 1110->1111 (via t0; s3 p3=1) (reversed)
+  sum 10000 -> 01111   (c4 s3 s2 s1 s0)
+  s0: tpLH =   252.0 ps   final 1.800 V ok
+  s1: tpLH =   359.9 ps   final 1.800 V ok
+  s2: tpLH =   413.2 ps   final 1.800 V ok
+  s3: tpLH =   478.4 ps   final 1.800 V ok
+  c4: tpHL =   461.6 ps   final 0.000 V ok
+
+p0_slow_up: B=0000 c0=1, A 0110->0111 (via t0; s3 p3=0)
+  sum 00111 -> 01000   (c4 s3 s2 s1 s0)
+  s0: tpHL =   259.4 ps   final -0.000 V ok
+  s1: tpHL =   356.4 ps   final 0.000 V ok
+  s2: tpHL =   398.6 ps   final 0.000 V ok
+  s3: tpLH =   546.5 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+p0_slow_dn: B=0000 c0=1, A 0110->0111 (via t0; s3 p3=0) (reversed)
+  sum 01000 -> 00111   (c4 s3 s2 s1 s0)
+  s0: tpLH =   252.0 ps   final 1.800 V ok
+  s1: tpLH =   359.8 ps   final 1.800 V ok
+  s2: tpLH =   413.1 ps   final 1.800 V ok
+  s3: tpHL =   569.8 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+p1_fast_up: B=0000 c0=1, A 1101->1111 (via t1; s3 p3=1)
+  sum 01110 -> 10000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpHL =   260.5 ps   final -0.000 V ok
+  s2: tpHL =   404.6 ps   final 0.000 V ok
+  s3: tpHL =   453.1 ps   final 0.000 V ok
+  c4: tpLH =   401.2 ps   final 1.800 V ok
+
+p1_fast_dn: B=0000 c0=1, A 1101->1111 (via t1; s3 p3=1) (reversed)
+  sum 10000 -> 01110   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpLH =   251.0 ps   final 1.800 V ok
+  s2: tpLH =   407.3 ps   final 1.800 V ok
+  s3: tpLH =   468.7 ps   final 1.800 V ok
+  c4: tpHL =   449.6 ps   final 0.000 V ok
+
+p1_slow_up: B=0000 c0=1, A 0101->0111 (via t1; s3 p3=0)
+  sum 00110 -> 01000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpHL =   260.5 ps   final -0.000 V ok
+  s2: tpHL =   405.1 ps   final 0.000 V ok
+  s3: tpLH =   552.2 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+p1_slow_dn: B=0000 c0=1, A 0101->0111 (via t1; s3 p3=0) (reversed)
+  sum 01000 -> 00110   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpLH =   251.0 ps   final 1.800 V ok
+  s2: tpLH =   409.8 ps   final 1.800 V ok
+  s3: tpHL =   562.6 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+p2_fast_up: B=0000 c0=1, A 1011->1111 (via t2; s3 p3=1)
+  sum 01100 -> 10000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: tpHL =   260.4 ps   final -0.000 V ok
+  s3: tpHL =   437.3 ps   final 0.000 V ok
+  c4: tpLH =   385.1 ps   final 1.800 V ok
+
+p2_fast_dn: B=0000 c0=1, A 1011->1111 (via t2; s3 p3=1) (reversed)
+  sum 10000 -> 01100   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: tpLH =   251.1 ps   final 1.800 V ok
+  s3: tpLH =   436.0 ps   final 1.800 V ok
+  c4: tpHL =   414.3 ps   final 0.000 V ok
+
+p2_slow_up: B=0000 c0=1, A 0011->0111 (via t2; s3 p3=0)
+  sum 00100 -> 01000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: tpHL =   260.4 ps   final -0.000 V ok
+  s3: tpLH =   537.2 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+p2_slow_dn: B=0000 c0=1, A 0011->0111 (via t2; s3 p3=0) (reversed)
+  sum 01000 -> 00100   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: tpLH =   251.1 ps   final 1.800 V ok
+  s3: tpHL =   531.1 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+p3_c4_up: B=0000 c0=1, A 0111->1111 (via t3 -> c4; s3 via p3)
+  sum 01000 -> 10000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: tpHL =   260.3 ps   final -0.000 V ok
+  c4: tpLH =   345.9 ps   final 1.800 V ok
+
+p3_c4_dn: B=0000 c0=1, A 0111->1111 (via t3 -> c4; s3 via p3) (reversed)
+  sum 10000 -> 01000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: tpLH =   251.1 ps   final 1.800 V ok
+  c4: tpHL =   354.9 ps   final 0.000 V ok
+
+b0_slow_up: A=0110 c0=1, B 0000->0001 (via t0 from b0; s3 p3=0)
+  sum 00111 -> 01000   (c4 s3 s2 s1 s0)
+  s0: tpHL =   262.3 ps   final -0.000 V ok
+  s1: tpHL =   383.0 ps   final 0.000 V ok
+  s2: tpHL =   425.2 ps   final 0.000 V ok
+  s3: tpLH =   573.1 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+b0_slow_dn: A=0110 c0=1, B 0000->0001 (via t0 from b0; s3 p3=0) (reversed)
+  sum 01000 -> 00111   (c4 s3 s2 s1 s0)
+  s0: tpLH =   262.5 ps   final 1.800 V ok
+  s1: tpLH =   376.3 ps   final 1.800 V ok
+  s2: tpLH =   429.7 ps   final 1.800 V ok
+  s3: tpHL =   586.4 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+b1_slow_up: A=0101 c0=1, B 0000->0010 (via t1 from b1; s3 p3=0)
+  sum 00110 -> 01000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpHL =   263.4 ps   final -0.000 V ok
+  s2: tpHL =   431.8 ps   final 0.000 V ok
+  s3: tpLH =   578.8 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+b1_slow_dn: A=0101 c0=1, B 0000->0010 (via t1 from b1; s3 p3=0) (reversed)
+  sum 01000 -> 00110   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpLH =   261.5 ps   final 1.800 V ok
+  s2: tpLH =   426.4 ps   final 1.800 V ok
+  s3: tpHL =   579.2 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+b2_slow_up: A=0011 c0=1, B 0000->0100 (via t2 from b2; s3 p3=0)
+  sum 00100 -> 01000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: tpHL =   263.3 ps   final -0.000 V ok
+  s3: tpLH =   563.8 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+b2_slow_dn: A=0011 c0=1, B 0000->0100 (via t2 from b2; s3 p3=0) (reversed)
+  sum 01000 -> 00100   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: tpLH =   261.5 ps   final 1.800 V ok
+  s3: tpHL =   547.6 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+b3_c4_up: A=0111 c0=1, B 0000->1000 (via t3 from b3 -> c4)
+  sum 01000 -> 10000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: tpHL =   263.2 ps   final -0.000 V ok
+  c4: tpLH =   372.4 ps   final 1.800 V ok
+
+b3_c4_dn: A=0111 c0=1, B 0000->1000 (via t3 from b3 -> c4) (reversed)
+  sum 10000 -> 01000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: tpLH =   261.6 ps   final 1.800 V ok
+  c4: tpHL =   371.4 ps   final 0.000 V ok
+
+p1_direct_up: B=0000 c0=0, A 0000->0010 (s1 = p1 only)
+  sum 00000 -> 00010   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpLH =   363.4 ps   final 1.800 V ok
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: stays 0   final 0.000 V ok   no glitch past VDD/2
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+p1_direct_dn: B=0000 c0=0, A 0000->0010 (s1 = p1 only) (reversed)
+  sum 00010 -> 00000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: tpHL =   340.0 ps   final 0.000 V ok
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: stays 0   final 0.000 V ok   no glitch past VDD/2
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+p3_direct_up: B=0000 c0=0, A 0000->1000 (s3 = p3 only)
+  sum 00000 -> 01000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: tpLH =   363.0 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+p3_direct_dn: B=0000 c0=0, A 0000->1000 (s3 = p3 only) (reversed)
+  sum 01000 -> 00000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: tpHL =   340.0 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+b3_direct_up: A=0000 c0=0, B 0000->1000 (s3 = p3 only, b side)
+  sum 00000 -> 01000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: tpLH =   365.7 ps   final 1.800 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+b3_direct_dn: A=0000 c0=0, B 0000->1000 (s3 = p3 only, b side) (reversed)
+  sum 01000 -> 00000   (c4 s3 s2 s1 s0)
+  s0: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s1: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s2: stays 0   final 0.000 V ok   no glitch past VDD/2
+  s3: tpHL =   350.5 ps   final 0.000 V ok
+  c4: stays 0   final 0.000 V ok   no glitch past VDD/2
+
+allp_up: B=0000 c0=1, A 0000->1111 (all p, t change)
+  sum 00001 -> 10000   (c4 s3 s2 s1 s0)
+  s0: tpHL =   259.4 ps   final -0.000 V ok
+  s1: stays 0   final -0.000 V ok   no glitch past VDD/2
+  s2: stays 0   final -0.000 V ok   no glitch past VDD/2
+  s3: stays 0   final -0.000 V ok   no glitch past VDD/2
+  c4: tpLH =   399.6 ps   final 1.800 V ok
+
+allp_dn: B=0000 c0=1, A 0000->1111 (all p, t change) (reversed)
+  sum 10000 -> 00001   (c4 s3 s2 s1 s0)
+  s0: tpLH =   252.4 ps   final 1.800 V ok
+  s1: stays 0   final 0.000 V ok   glitch crossed VDD/2 (last at +441 ps)
+  s2: stays 0   final 0.000 V ok   glitch crossed VDD/2 (last at +431 ps)
+  s3: stays 0   final 0.000 V ok   glitch crossed VDD/2 (last at +431 ps)
+  c4: tpHL =   256.9 ps   final 0.000 V ok
+
+Slowest output per run:
+  b0_slow_dn     s3 tpHL   586.4 ps
+  b1_slow_dn     s3 tpHL   579.2 ps
+  b1_slow_up     s3 tpLH   578.8 ps
+  b0_slow_up     s3 tpLH   573.1 ps
+  g0_a_slow_dn   s3 tpHL   570.1 ps
+  p0_slow_dn     s3 tpHL   569.8 ps
+  g0_a_slow_up   s3 tpLH   564.3 ps
+  b2_slow_up     s3 tpLH   563.8 ps
+  p1_slow_dn     s3 tpHL   562.6 ps
+  p1_slow_up     s3 tpLH   552.2 ps
+  b2_slow_dn     s3 tpHL   547.6 ps
+  p0_slow_up     s3 tpLH   546.5 ps
+  p2_slow_up     s3 tpLH   537.2 ps
+  p2_slow_dn     s3 tpHL   531.1 ps
+  g0_b_fast_dn   s3 tpLH   497.3 ps
+  g0_a_fast_dn   s3 tpLH   479.9 ps
+  p0_fast_dn     s3 tpLH   478.4 ps
+  g0_b_fast_up   s3 tpHL   476.2 ps
+  p1_fast_dn     s3 tpLH   468.7 ps
+  g0_a_fast_up   s3 tpHL   468.4 ps
+  p1_fast_up     s3 tpHL   453.1 ps
+  p0_fast_up     s3 tpHL   450.2 ps
+  g1_a_up        s3 tpHL   448.7 ps
+  p2_fast_up     s3 tpHL   437.3 ps
+  p2_fast_dn     s3 tpLH   436.0 ps
+  g1_a_dn        s3 tpLH   417.3 ps
+  allp_up        c4 tpLH   399.6 ps
+  g2_a_up        c4 tpLH   380.7 ps
+  b3_c4_up       c4 tpLH   372.4 ps
+  b3_c4_dn       c4 tpHL   371.4 ps
+  b3_direct_up   s3 tpLH   365.7 ps
+  p1_direct_up   s1 tpLH   363.4 ps
+  p3_direct_up   s3 tpLH   363.0 ps
+  p3_c4_dn       c4 tpHL   354.9 ps
+  b3_direct_dn   s3 tpHL   350.5 ps
+  c0_0111_up     s3 tpLH   347.5 ps
+  p3_c4_up       c4 tpLH   345.9 ps
+  p3_direct_dn   s3 tpHL   340.0 ps
+  p1_direct_dn   s1 tpHL   340.0 ps
+  g2_a_dn        c4 tpHL   331.5 ps
+  c0_0011_up     s2 tpLH   319.5 ps
+  c0_0111_dn     s3 tpHL   317.1 ps
+  c0_0011_dn     s2 tpHL   293.6 ps
+  c0_0001_up     s1 tpLH   290.9 ps
+  c0_0001_dn     s1 tpHL   269.2 ps
+  allp_dn        c4 tpHL   256.9 ps
+  q9_up          s3 tpHL   247.9 ps
+  q9_dn          s3 tpLH   225.8 ps
+
+FINAL VALUES: ALL CORRECT
+SUMMARY q9_ps=247.9 worst_ps=586.4 worst_run=b0_slow_dn worst_out=s3 final=ok

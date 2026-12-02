@@ -1,0 +1,8 @@
+common T = 1335
+REGCHECK base at 1335 ps: PASS (47 vectors)
+REGCHECK s0 at 1335 ps: PASS (47 vectors)
+REGCHECK s1 at 1335 ps: PASS (47 vectors)
+T = 1335 ps (0.749 GHz), 10 cycles, 11 random vectors (seed 7), same inputs for all DUTs
+POWER base Pavg = 2317.8 uW
+POWER s0 Pavg = 2347.4 uW
+POWER s1 Pavg = 2036.5 uW

@@ -1,0 +1,11 @@
+  s0 T = 1700 ps: pass
+  s0 T = 1690 ps: pass
+  s0 T = 1680 ps: pass
+  s0 T = 1670 ps: pass
+  s0 T = 1660 ps: pass
+  s0 T = 1650 ps: pass
+  s0 T = 1640 ps: pass
+  s0 T = 1630 ps: pass
+  s0 T = 1620 ps: pass
+  s0 T = 1610 ps: FAIL [(9, 's7')]
+TMIN s0 1620 ps

@@ -1,0 +1,25 @@
+[dumpfile] "tb_boolean.vcd"
+[timestart] 396330000
+[size] 1300 560
+[pos] 40 40
+*-19.000000 396336000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 200
+[signals_width] 250
+-Sahej_Goel-2025112004-PartIII-2-boolean-top_cla4-worstcase
+@28
+tb_boolean.u4.step
+@22
+tb_boolean.sw4[15:0]
+-input registers
+@24
+tb_boolean.u4.a_reg[3:0]
+tb_boolean.u4.b_reg[3:0]
+@28
+tb_boolean.u4.c0_reg
+-output registers (LED4 = c4, LED3..0 = sum)
+@24
+tb_boolean.u4.s_reg[3:0]
+@28
+tb_boolean.u4.c4_reg
+@22
+tb_boolean.led4[15:0]

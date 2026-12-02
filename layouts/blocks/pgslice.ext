@@ -1,0 +1,107 @@
+timestamp 1796107893
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use L_xor2 Xp 1 0 160 0 1 0
+use L_tinv Xt 1 0 116 0 1 0
+use L_nor2 Xnr 1 0 72 0 1 0
+use L_inv Xg 1 0 44 0 1 0
+use L_nand2 Xgb 1 0 0 0 1 0
+port "a" 1 2 4 167 9 m4
+port "b" 2 11 13 176 18 m4
+port "p" 3 162 84 167 89 m2
+port "t" 4 118 93 123 98 m2
+port "g" 5 46 93 51 98 m2
+port "gbar" 6 20 22 51 27 m4
+port "gnd" 8 0 0 284 6 m1
+port "vdd" 7 0 152 284 158 m1
+node "a" 6 533.961 2 4 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 75 60 735 324 825 340 0 0 0 0
+node "b" 6 522.177 11 13 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 75 60 735 324 825 340 0 0 0 0
+node "tb" 2 321.359 98 75 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 445 198 125 60 0 0 0 0
+node "p" 0 108.247 162 84 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "t" 0 108.247 118 93 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "g" 0 108.247 46 93 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 0 0 0 0 0 0 0 0
+node "gbar" 3 333.432 20 22 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 535 234 155 72 0 0 0 0
+node "gnd" 4 1119.45 0 0 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704 580 0 0 0 0 0 0 0 0 0 0
+node "vdd" 4 1119.45 0 152 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704 580 0 0 0 0 0 0 0 0 0 0
+cap "gnd" "b" 0.132558
+cap "gbar" "b" 152.595
+cap "gnd" "a" 26.2884
+cap "tb" "b" 46.125
+cap "b" "a" 594.503
+cap "Xnr/b" "Xgb/a_15_9#" 7.53261
+cap "Xgb/vdd" "Xg/y" 0.180942
+cap "Xnr/a" "Xnr/gnd" 6.38332
+cap "Xg/a" "Xgb/a_15_9#" 5.46976
+cap "Xnr/a" "Xg/y" 0.84313
+cap "Xnr/b" "Xnr/gnd" 10.3812
+cap "Xnr/b" "Xg/y" 4.09798
+cap "Xg/a" "Xnr/gnd" 3.72562
+cap "Xgb/vdd" "Xnr/a" -0.623885
+cap "Xg/a" "Xg/y" 13.05
+cap "Xgb/vdd" "Xnr/b" 1.18886
+cap "Xnr/y" "Xg/y" 30.1277
+cap "Xnr/a" "Xnr/b" 32.6633
+cap "Xgb/vdd" "Xg/a" 11.055
+cap "Xgb/vdd" "Xnr/y" 0.111443
+cap "Xnr/a" "Xg/a" 49.2207
+cap "Xnr/a" "Xnr/y" 0.0167526
+cap "Xnr/b" "Xg/a" 15.235
+cap "Xnr/b" "Xnr/y" 5.48647
+cap "Xnr/a" "Xgb/a_15_9#" 0.0229073
+cap "Xnr/b" "Xt/a" 17.6588
+cap "Xp/b" "Xt/a" 2.89826
+cap "Xnr/vdd" "Xt/y" 0.20449
+cap "Xnr/b" "Xp/a" 0.339873
+cap "Xp/b" "Xp/a" 16.3385
+cap "Xnr/vdd" "Xp/a_4_9#" 0.180947
+cap "Xp/b" "Xp/gnd" 11.7835
+cap "Xp/b" "Xt/y" 5.96971
+cap "Xt/a" "Xp/a" 13.7363
+cap "Xnr/vdd" "Xnr/a" -0.0306792
+cap "Xp/b" "Xp/a_4_9#" 3.84641
+cap "Xnr/vdd" "Xp/y" 0.153363
+cap "Xt/a" "Xp/gnd" 0.684179
+cap "Xp/b" "Xnr/vdd" 0.769918
+cap "Xnr/vdd" "Xnr/b" 0.153363
+cap "Xp/a" "Xp/gnd" 2.81216
+cap "Xp/a" "Xt/y" 0.0232975
+cap "Xt/a" "Xp/a_4_9#" 0.191975
+cap "Xp/b" "Xnr/b" 0.553361
+cap "Xp/a" "Xp/a_4_9#" 13.0414
+cap "Xnr/vdd" "Xt/a" 2.44812
+cap "Xt/a" "Xnr/a" 23.1134
+cap "Xnr/vdd" "Xp/a" -0.235236
+cap "Xt/y" "Xp/a_4_9#" 0.38395
+cap "Xnr/vdd" "Xg/a" 1.42109e-14
+cap "Xnr/vdd" "Xgb/y" 0.112589
+cap "Xnr/vdd" "Xg/y" 0.112589
+cap "Xnr/vdd" "Xnr/y" 0.0321683
+cap "Xt/y" "Xt/a" -4.44089e-16
+cap "Xp/vdd" "Xnr/b" 4.44089e-16
+cap "Xp/a_4_9#" "Xp/vdd" 0.112589
+merge "Xgb/vdd" "vdd" -2637.7 0 0 0 0 -1464 -512 0 0 0 0 0 0 0 0 -1704 -628 0 0 0 0 0 0 0 0 0 0
+merge "vdd" "Xt/vdd"
+merge "Xt/vdd" "Xp/vdd"
+merge "Xp/vdd" "Xg/vdd"
+merge "Xg/vdd" "Xnr/vdd"
+merge "Xp/a" "Xgb/a" -340.194 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -75 -60 0 0 0 0 0 0 0 0
+merge "Xgb/a" "Xnr/a"
+merge "Xnr/a" "a"
+merge "Xp/b" "Xgb/b" -310.443 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -75 -60 0 0 0 0 0 0 0 0
+merge "Xgb/b" "Xnr/b"
+merge "Xnr/b" "b"
+merge "Xp/y" "p" -108.401 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "Xt/gnd" "Xp/gnd" -1167.55 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1704 -628 0 0 0 0 0 0 0 0 0 0
+merge "Xp/gnd" "Xgb/gnd"
+merge "Xgb/gnd" "Xg/gnd"
+merge "Xg/gnd" "Xnr/gnd"
+merge "Xnr/gnd" "gnd"
+merge "Xgb/y" "Xg/a" -300.608 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "Xg/a" "gbar"
+merge "Xt/a" "Xnr/y" -268.512 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -50 -40 0 0 0 0 0 0 0 0
+merge "Xnr/y" "tb"
+merge "Xt/y" "t" -108.554 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "Xg/y" "g" -159.904 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0

@@ -1,0 +1,38 @@
+* NGSPICE file created from L_nand3.ext - technology: scmos
+
+.subckt L_nand3 a b c y vdd gnd
+M1000 y b vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.134p ps=3.06u
+M1001 vdd a y vdd CMOSP w=1.8u l=0.18u
++  ad=1.134p pd=3.06u as=1.458p ps=5.22u
+M1002 a_15_9# a y Gnd CMOSN w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=2.187p ps=7.02u
+M1003 a_31_9# b a_15_9# Gnd CMOSN w=2.7u l=0.18u
++  ad=1.701p pd=3.96u as=1.701p ps=3.96u
+M1004 gnd c a_31_9# Gnd CMOSN w=2.7u l=0.18u
++  ad=2.187p pd=7.02u as=1.701p ps=3.96u
+M1005 vdd c y vdd CMOSP w=1.8u l=0.18u
++  ad=1.458p pd=5.22u as=1.134p ps=3.06u
+C0 y gnd 0.055126f
+C1 b y 0.015445f
+C2 a gnd 0.00113f
+C3 a_15_9# gnd 3.97e-19
+C4 a b 0.155728f
+C5 vdd c 0.219252f
+C6 c y 0.015951f
+C7 b gnd 0.00113f
+C8 a_31_9# gnd 3.97e-19
+C9 vdd y 0.271846f
+C10 a c 0.009573f
+C11 vdd a 0.187249f
+C12 c gnd 0.001733f
+C13 b c 0.155585f
+C14 a y 0.138468f
+C15 vdd b 0.209525f
+C16 gnd 0 0.30086f
+C17 y 0 1.02251f
+C18 c 0 0.838873f
+C19 b 0 0.533689f
+C20 a 0 0.78835f
+C21 vdd 0 7.575161f
+.ends

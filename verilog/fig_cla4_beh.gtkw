@@ -1,0 +1,23 @@
+[dumpfile] "tb_cla4.vcd"
+[timestart] 478000
+[size] 1300 560
+[pos] 40 40
+*-14.000000 480000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 220
+-Sahej_Goel-2025112004-PartIII-cla4-struct-vs-beh
+@24
+tb_cla4.a[3:0]
+tb_cla4.b[3:0]
+@28
+tb_cla4.c0
+-structural cla4
+@24
+tb_cla4.s[3:0]
+@28
+tb_cla4.c4
+-behavioural cla4_beh
+@24
+tb_cla4.sbeh[3:0]
+@28
+tb_cla4.c4beh

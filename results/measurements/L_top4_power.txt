@@ -1,0 +1,5 @@
+Tmin used: 985
+T = 985 ps (1.015 GHz), sizing: defaults, 89 vectors
+  correctness: PASS
+  hold: earliest adder-output change 280.0 ps after a clock edge (v(xtop.ss0), edge 11); thold = 14 ps -> margin 266.0 ps OK
+  power: Pavg (VDD supply) = 3271.6 uW;  clock source = 223.2 uW

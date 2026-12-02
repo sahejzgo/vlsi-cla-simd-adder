@@ -1,0 +1,19 @@
+  s0 T = 1500 ps: pass
+  s0 T = 1490 ps: pass
+  s0 T = 1480 ps: pass
+  s0 T = 1470 ps: pass
+  s0 T = 1460 ps: pass
+  s0 T = 1450 ps: pass
+  s0 T = 1440 ps: pass
+  s0 T = 1430 ps: pass
+  s0 T = 1420 ps: pass
+  s0 T = 1410 ps: pass
+  s0 T = 1400 ps: pass
+  s0 T = 1390 ps: pass
+  s0 T = 1380 ps: pass
+  s0 T = 1370 ps: pass
+  s0 T = 1360 ps: pass
+  s0 T = 1350 ps: pass
+  s0 T = 1340 ps: pass
+  s0 T = 1330 ps: FAIL [(18, 's7')]
+TMIN s0 1340 ps

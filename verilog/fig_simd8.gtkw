@@ -1,0 +1,24 @@
+[dumpfile] "tb_simd8.vcd"
+[timestart] 0
+[size] 1300 650
+[pos] 40 40
+*-13.000000 2000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 200
+-Sahej_Goel-2025112004-PartIII-simd8-both-modes
+@22
+tb_simd8.a[7:0]
+tb_simd8.b[7:0]
+@28
+tb_simd8.cin0
+tb_simd8.mode
+tb_simd8.dut.cin1
+@22
+tb_simd8.s[7:0]
+@28
+tb_simd8.co0
+tb_simd8.co1
+@22
+tb_simd8.sb[7:0]
+@28
+tb_simd8.bco1
